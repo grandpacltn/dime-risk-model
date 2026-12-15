@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dime Logistics: late-delivery risk check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --steel: #E6EBF0;
+    --ink: #16243B;
+    --ink-soft: #4A5B72;
+    --paper: #FFFFFF;
+    --rule: #C7D1DB;
+    --maple: #C8102E;
+    --amber: #C98306;
+    --spruce: #2E7D5B;
+    --band: var(--ink-soft);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: "Archivo", system-ui, sans-serif;
+    font-variation-settings: "wdth" 100;
+    color: var(--ink);
+    background:
+      radial-gradient(circle at 1px 1px, rgba(22,36,59,.07) 1px, transparent 0) 0 0 / 22px 22px,
+      var(--steel);
+    line-height: 1.5;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 64px; }
+
+  /* Header */
+  header { max-width: 720px; margin-bottom: 40px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; color: var(--ink-soft); margin-bottom: 28px; }
+  .brand svg { flex: none; }
+  h1 {
+    font-variation-settings: "wdth" 68;
+    font-weight: 850;
+    font-size: clamp(44px, 7vw, 84px);
+    line-height: .92;
+    letter-spacing: -.01em;
+    margin: 0 0 18px;
+  }
+  .lede { font-size: 18px; color: var(--ink-soft); margin: 0; max-width: 60ch; }
+
+  /* Layout */
+  .desk { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 28px; align-items: start; }
+  @media (max-width: 880px) { .desk { grid-template-columns: 1fr; } }
+
+  /* Waybill (form) */
+  .waybill {
+    background: var(--paper);
+    border-radius: 4px;
+    padding: 30px 28px 28px;
+    position: relative;
+    box-shadow: 0 1px 0 var(--rule), 0 18px 40px -24px rgba(22,36,59,.45);
+  }
+  .waybill::before {           /* perforated tear-off edge */
+    content: ""; position: absolute; left: 0; right: 0; top: -7px; height: 14px;
+    background: radial-gradient(circle at 7px 7px, var(--steel) 5px, transparent 5.5px) 0 0 / 18px 14px repeat-x;
+  }
+  .waybill h2 { font-size: 20px; font-weight: 750; margin: 0 0 4px; }
+  .waybill .hint { font-size: 14px; color: var(--ink-soft); margin: 0 0 22px; }
+
+  .samples { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .samples button {
+    font: inherit; font-size: 14px; font-weight: 600;
+    border: 1.5px solid var(--rule); background: transparent; color: var(--ink);
+    padding: 7px 12px; border-radius: 999px; cursor: pointer;
+  }
+  .samples button:hover { border-color: var(--ink); }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 14px; }
+  .full { grid-column: 1 / -1; }
+  label { display: block; font-size: 14px; font-weight: 650; margin-bottom: 6px; }
+  label small { font-weight: 400; color: var(--ink-soft); }
+  select, input {
+    width: 100%; font: inherit; font-size: 16px; color: var(--ink);
+    background: #F6F8FA; border: 1.5px solid var(--rule); border-radius: 4px;
+    padding: 10px 12px; appearance: none;
+  }
+  select {
+    background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%);
+    background-position: calc(100% - 18px) 55%, calc(100% - 13px) 55%;
+    background-size: 5px 5px; background-repeat: no-repeat; padding-right: 34px;
+  }
+  select:focus, input:focus, button:focus-visible { outline: 3px solid rgba(200,16,46,.35); outline-offset: 1px; border-color: var(--ink); }
+  .check {
+    margin-top: 24px; width: 100%;
+    font: inherit; font-size: 17px; font-weight: 750; letter-spacing: .01em;
+    color: #fff; background: var(--ink); border: 0; border-radius: 4px;
+    padding: 15px 18px; cursor: pointer;
+  }
+  .check:hover { background: #0F1A2C; }
+  .check[disabled] { opacity: .6; cursor: progress; }
+
+  /* Risk tag (result) */
+  .tag {
+    background: var(--paper); border-radius: 4px; position: relative; overflow: hidden;
+    box-shadow: 0 1px 0 var(--rule), 0 18px 40px -24px rgba(22,36,59,.45);
+    min-height: 100%;
+  }
+  .tag-head { border-bottom: 2px dashed var(--rule); padding: 26px 28px 22px; }
+  .route { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; }
+  .city { font-variation-settings: "wdth" 75; font-weight: 800; font-size: clamp(24px, 3.4vw, 34px); line-height: 1; }
+  .city small { display: block; font-variation-settings: "wdth" 100; font-weight: 500; font-size: 13px; color: var(--ink-soft); margin-top: 6px; }
+  .line { position: relative; height: 2px; background: var(--ink); }
+  .line::before, .line::after { content: ""; position: absolute; top: -5px; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink); }
+  .line::before { left: -2px; } .line::after { right: -2px; background: var(--ink); }
+  .line span { position: absolute; left: 50%; top: -28px; transform: translateX(-50%); white-space: nowrap; font-size: 13px; font-weight: 600; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .ship-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 18px; font-size: 14px; color: var(--ink-soft); }
+  .ship-meta b { color: var(--ink); font-weight: 650; }
+  .ship-meta .km { display: none; }
+
+  .tag-body { padding: 26px 28px 30px; position: relative; }
+  .score-row { display: flex; align-items: flex-end; gap: 16px; }
+  .score { font-variation-settings: "wdth" 62; font-weight: 900; font-size: clamp(88px, 13vw, 132px); line-height: .8; color: var(--band); font-variant-numeric: tabular-nums; }
+  .score-label { font-size: 15px; color: var(--ink-soft); padding-bottom: 8px; max-width: 18ch; }
+
+  .stamp {
+    position: absolute; right: 26px; top: 18px; transform: rotate(-9deg);
+    border: 4px solid var(--band); color: var(--band); border-radius: 6px;
+    padding: 8px 14px 6px; text-align: center; line-height: 1;
+    font-variation-settings: "wdth" 70; font-weight: 900; font-size: 30px;
+    mix-blend-mode: multiply; opacity: .92;
+    -webkit-mask: radial-gradient(circle at 30% 40%, #000 60%, rgba(0,0,0,.75) 61%) ;
+  }
+  .stamp small { display: block; font-variation-settings: "wdth" 100; font-weight: 700; font-size: 11px; margin-top: 4px; letter-spacing: .02em; }
+  .stamp.thump { animation: thump .38s cubic-bezier(.2,1.6,.4,1) both; }
+  @keyframes thump { from { transform: rotate(-9deg) scale(1.8); opacity: 0; } to { transform: rotate(-9deg) scale(1); opacity: .92; } }
+
+  .scale { margin: 30px 0 8px; }
+  .bar { position: relative; height: 10px; border-radius: 5px; overflow: visible;
+         background: linear-gradient(90deg, var(--spruce) 0 33.33%, var(--amber) 33.33% 66.66%, var(--maple) 66.66% 100%); }
+  .marker { position: absolute; top: -7px; width: 4px; height: 24px; margin-left: -2px; background: var(--ink); border-radius: 2px; transition: left .6s cubic-bezier(.2,.8,.2,1); }
+  .scale-key { display: grid; grid-template-columns: repeat(3, 1fr); font-size: 13px; color: var(--ink-soft); margin-top: 8px; }
+  .scale-key span:nth-child(2) { text-align: center; } .scale-key span:nth-child(3) { text-align: right; }
+
+  .why { margin-top: 26px; }
+  .why h3, .todo h3 { font-size: 15px; font-weight: 750; margin: 0 0 10px; }
+  .drivers { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .drivers li { background: #EEF2F6; border-radius: 4px; padding: 7px 11px; font-size: 15px; font-weight: 600; }
+  .drivers li:first-child { background: var(--ink); color: #fff; }
+  .drivers li.none { background: #EEF2F6; color: var(--ink-soft); font-weight: 500; }
+  .todo { margin-top: 22px; border-left: 4px solid var(--band); padding: 4px 0 4px 16px; }
+  .todo p { margin: 0; font-size: 17px; font-weight: 550; max-width: 52ch; }
+
+  .empty { padding: 56px 28px; text-align: left; }
+  .empty h2 { font-variation-settings: "wdth" 75; font-size: 30px; font-weight: 800; line-height: 1.05; margin: 0 0 10px; }
+  .empty p { color: var(--ink-soft); margin: 0; max-width: 44ch; }
+  .error { color: var(--maple); font-weight: 600; margin-top: 14px; font-size: 15px; }
+
+  footer { margin-top: 40px; font-size: 14px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 8px 24px; }
+  footer a { color: var(--ink); font-weight: 650; }
+
+  [hidden] { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { .stamp.thump { animation: none; } .marker { transition: none; } }
+  @media (max-width: 520px) {
+    .wrap { padding-top: 32px; }
+    .grid { grid-template-columns: 1fr; }
+    .line span { display: none; }
+    .ship-meta .km { display: inline; }
+    .route { gap: 10px; }
+    .stamp { position: static; display: inline-block; margin-bottom: 18px; transform: rotate(-4deg); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="6" width="24" height="15" rx="2" fill="none" stroke="#16243B" stroke-width="2"/><path d="M1 11h24" stroke="#16243B" stroke-width="2"/><circle cx="7" cy="16" r="1.6" fill="#C8102E"/></svg>
+      Dime Logistics
+    </div>
+    <h1>Will this parcel arrive on time?</h1>
+    <p class="lede">Enter a shipment as it's picked up. The model scores its risk of missing the promised date, explains why, and suggests what the hub supervisor should do.</p>
+  </header>
+
+  <main class="desk">
+    <form class="waybill" id="form" novalidate>
+      <h2>Shipment at pickup</h2>
+      <p class="hint">Or load a real shipment from September 2026:</p>
+      <div class="samples" id="samples">
+        <button type="button" data-sample="0">Toronto to Calgary, Express</button>
+        <button type="button" data-sample="1">Vancouver to Calgary, Standard</button>
+        <button type="button" data-sample="2">Montreal to Ottawa, Economy</button>
+      </div>
+
+      <div class="grid">
+        <div class="full">
+          <label for="lane">Route</label>
+          <select id="lane" required></select>
+        </div>
+        <div>
+          <label for="service">Service</label>
+          <select id="service">
+            <option>Express</option><option selected>Standard</option><option>Economy</option>
+          </select>
+        </div>
+        <div>
+          <label for="carrier">Carrier</label>
+          <select id="carrier" required></select>
+        </div>
+        <div>
+          <label for="days">Promised days</label>
+          <input id="days" type="number" min="1" max="10" value="4" inputmode="numeric">
+        </div>
+        <div>
+          <label for="weight">Weight <small>kg</small></label>
+          <input id="weight" type="number" min="0.1" step="0.1" value="8" inputmode="decimal">
+        </div>
+        <div>
+          <label for="parcels">Parcels</label>
+          <input id="parcels" type="number" min="1" value="1" inputmode="numeric">
+        </div>
+        <div>
+          <label for="pickup">Pickup time <small>hub local</small></label>
+          <input id="pickup" type="datetime-local" value="2026-09-01T10:00">
+        </div>
+      </div>
+
+      <button class="check" id="check" type="submit">Check delivery risk</button>
+      <p class="error" id="error" role="alert" hidden></p>
+    </form>
+
+    <section class="tag" aria-live="polite">
+      <div class="empty" id="empty">
+        <h2>The risk tag appears here.</h2>
+        <p>Pick a route and press Check delivery risk, or load one of the sample shipments.</p>
+      </div>
+
+      <div id="result" hidden>
+        <div class="tag-head">
+          <div class="route">
+            <div class="city" id="from"></div>
+            <div class="line"><span id="dist"></span></div>
+            <div class="city" id="to" style="text-align:right"></div>
+          </div>
+          <div class="ship-meta" id="meta"></div>
+        </div>
+        <div class="tag-body">
+          <div class="stamp" id="stamp"></div>
+          <div class="score-row">
+            <div class="score" id="score">0.0</div>
+            <div class="score-label">risk score out of 100</div>
+          </div>
+          <div class="scale" aria-hidden="true">
+            <div class="bar" id="bar"><div class="marker" id="marker"></div></div>
+            <div class="scale-key"><span>Low</span><span id="key-med">Medium</span><span id="key-high">High</span></div>
+          </div>
+          <div class="why">
+            <h3>What's driving the risk</h3>
+            <ul class="drivers" id="drivers"></ul>
+          </div>
+          <div class="todo">
+            <h3>What to do</h3>
+            <p id="action"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Logistic regression trained on Jan to Jun 2026 pickups. Tested on Jul to Sep: ROC-AUC 0.94.</span>
+    <a href="/docs">API documentation</a>
+  </footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let OPTIONS = null;
+const SAMPLES = [
+  { id: "SH-0007863", lane: "LN011", service: "Express",  carrier: "CR02", days: 3, weight: 4.0,  parcels: 1, pickup: "2026-09-01T18:39" },
+  { id: "SH-0007865", lane: "LN017", service: "Standard", carrier: "CR04", days: 2, weight: 3.0,  parcels: 1, pickup: "2026-09-01T16:07" },
+  { id: "TEST-LOW",   lane: "LN005", service: "Economy",  carrier: "CR01", days: 3, weight: 5.0,  parcels: 1, pickup: "2026-09-01T09:30" },
+];
+const BAND_LABEL = { High: "Act today", Medium: "Prioritise", Low: "On track" };
+const BAND_COLOR = { High: "var(--maple)", Medium: "var(--amber)", Low: "var(--spruce)" };
+
+function laneById(id) { return OPTIONS.lanes.find(l => l.id === id); }
+
+async function loadOptions() {
+  const res = await fetch("/api/options");
+  OPTIONS = await res.json();
+  $("lane").innerHTML = OPTIONS.lanes
+    .slice().sort((a, b) => a.origin.localeCompare(b.origin) || a.destination.localeCompare(b.destination))
+    .map((l, i, all) => {
+      const twin = all.filter(o => o.origin === l.origin && o.destination === l.destination).length > 1;
+      return `<option value="${l.id}">${l.origin} to ${l.destination} (${l.distance_km.toLocaleString()} km${twin ? ", lane " + l.id : ""})</option>`;
+    }).join("");
+  $("carrier").innerHTML = OPTIONS.carriers
+    .map(c => `<option value="${c.id}">${c.name} (${c.type.toLowerCase()})</option>`).join("");
+  $("key-med").textContent = `Medium ${Math.floor(OPTIONS.cutoffs.medium)}+`;
+  $("key-high").textContent = `High ${Math.floor(OPTIONS.cutoffs.high)}+`;
+  $("lane").value = "LN011";
+  syncDays();
+}
+
+function syncDays() {
+  const l = laneById($("lane").value);
+  if (l) $("days").value = l.standard_days;
+}
+
+function loadSample(i) {
+  const s = SAMPLES[i];
+  $("lane").value = s.lane; $("service").value = s.service; $("carrier").value = s.carrier;
+  $("days").value = s.days; $("weight").value = s.weight; $("parcels").value = s.parcels; $("pickup").value = s.pickup;
+  $("form").dataset.shipment = s.id;
+  check();
+}
+
+async function check(e) {
+  if (e) e.preventDefault();
+  $("error").hidden = true;
+  if (!$("pickup").value) { showError("Add a pickup time to check this shipment."); return; }
+  const body = {
+    shipment_id: $("form").dataset.shipment || null,
+    lane_id: $("lane").value,
+    service_level: $("service").value,
+    carrier_id: $("carrier").value,
+    promised_transit_days: Number($("days").value),
+    weight_kg: Number($("weight").value),
+    parcel_count: Number($("parcels").value),
+    pickup_datetime: $("pickup").value + ":00",
+  };
+  $("check").disabled = true; $("check").textContent = "Checking…";
+  try {
+    const res = await fetch("/predict", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const data = await res.json();
+    if (!res.ok) { showError(typeof data.detail === "string" ? data.detail : "Check the shipment details: one of the values isn't valid."); return; }
+    render(body, data);
+  } catch {
+    showError("The risk service didn't respond. Check it's running and try again.");
+  } finally {
+    $("check").disabled = false; $("check").textContent = "Check delivery risk";
+    delete $("form").dataset.shipment;
+  }
+}
+
+function showError(msg) { $("error").textContent = msg; $("error").hidden = false; }
+
+function render(req, r) {
+  const lane = laneById(req.lane_id);
+  const carrier = OPTIONS.carriers.find(c => c.id === req.carrier_id);
+  $("empty").hidden = true; $("result").hidden = false;
+  document.querySelector(".tag").style.setProperty("--band", BAND_COLOR[r.risk_band]);
+
+  $("from").innerHTML = `${lane.origin}<small>Origin hub</small>`;
+  $("to").innerHTML = `${lane.destination}<small>Destination hub</small>`;
+  $("dist").textContent = `${lane.distance_km.toLocaleString()} km by ${lane.mode.toLowerCase()}`;
+  const when = new Date(req.pickup_datetime).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  $("meta").innerHTML = [
+    r.shipment_id ? `<span><b>${r.shipment_id}</b></span>` : "",
+    `<span>${req.service_level}, promised in <b>${req.promised_transit_days} day${req.promised_transit_days > 1 ? "s" : ""}</b></span>`,
+    `<span>${carrier.name}</span>`,
+    `<span class="km">${lane.distance_km.toLocaleString()} km</span>`,
+    `<span>Picked up ${when}</span>`,
+  ].join("");
+
+  animateNumber($("score"), r.risk_score);
+  $("marker").style.left = markerPosition(r.risk_score) + "%";
+
+  const stamp = $("stamp");
+  stamp.innerHTML = `${r.risk_band} risk<small>${BAND_LABEL[r.risk_band]}</small>`;
+  stamp.classList.remove("thump"); void stamp.offsetWidth; stamp.classList.add("thump");
+
+  const drivers = [r.driver_1, r.driver_2].filter(d => d && d !== "None notable");
+  $("drivers").innerHTML = drivers.length
+    ? drivers.map(d => `<li>${d}</li>`).join("")
+    : `<li class="none">No single factor stands out</li>`;
+  $("action").textContent = r.recommended_action;
+}
+
+// Each band gets a third of the bar; the marker sits proportionally inside its band
+function markerPosition(score) {
+  const m = OPTIONS.cutoffs.medium, h = OPTIONS.cutoffs.high;
+  let pos;
+  if (score < m) pos = (score / m) * 33.33;
+  else if (score < h) pos = 33.33 + ((score - m) / (h - m)) * 33.33;
+  else pos = 66.66 + ((score - h) / (100 - h)) * 33.34;
+  return Math.min(99.4, Math.max(.6, pos));
+}
+
+function animateNumber(el, to) {
+  const fmt = v => v.toFixed(1);
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = fmt(to); return; }
+  const start = performance.now(), dur = 650;
+  const step = t => {
+    const p = Math.min(1, (t - start) / dur), eased = 1 - Math.pow(1 - p, 3);
+    el.textContent = fmt(to * eased);
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+$("lane").addEventListener("change", syncDays);
+$("form").addEventListener("submit", check);
+$("samples").addEventListener("click", e => { const b = e.target.closest("button"); if (b) loadSample(Number(b.dataset.sample)); });
+loadOptions();
+</script>
+</body>
+</html>
