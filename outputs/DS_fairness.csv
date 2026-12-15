@@ -1,0 +1,18 @@
+attribute,group,shipments,actual_late_rate,flag_rate,recall,precision
+Customer_Segment,E-Commerce Merchant,697,0.258,0.212,0.678,0.824
+Customer_Segment,Enterprise B2B,550,0.289,0.211,0.629,0.862
+Customer_Segment,Individual Sender,316,0.266,0.193,0.631,0.869
+Customer_Segment,Retail Chain,350,0.291,0.229,0.706,0.9
+Customer_Segment,Sme,1149,0.25,0.178,0.62,0.868
+Account_Type,Contract,1469,0.265,0.204,0.666,0.866
+Account_Type,Pay-as-you-go,1593,0.266,0.195,0.629,0.855
+Experience_Band,0-3 yrs,414,0.295,0.234,0.664,0.835
+Experience_Band,4-8 yrs,1631,0.259,0.19,0.645,0.877
+Experience_Band,9+ yrs,1015,0.264,0.201,0.649,0.853
+Carrier_Type,Contracted,1631,0.286,0.21,0.655,0.892
+Carrier_Type,Own Fleet,1443,0.243,0.188,0.64,0.824
+Region,Atlantic,144,0.111,0.014,0.125,1.0
+Region,Central,1110,0.199,0.164,0.724,0.879
+Region,East,448,0.013,0.007,0.167,0.333
+Region,Prairies,1010,0.478,0.364,0.644,0.845
+Region,West,362,0.251,0.166,0.615,0.933

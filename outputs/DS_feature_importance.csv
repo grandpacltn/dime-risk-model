@@ -1,0 +1,9 @@
+feature_group,AUC_drop_when_shuffled
+Route / lane,0.2836
+Service promise,0.2223
+Destination hub staffing,0.0628
+Origin hub staffing,0.0413
+Shipment & timing,0.0208
+Carrier,0.004
+Hub volume,0.0018
+Weather,0.0015

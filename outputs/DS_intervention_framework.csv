@@ -1,0 +1,10 @@
+risk_driver,recommended_supervisor_action
+Origin hub staffing,Prioritise in origin sort queue; request overtime / temp cover at origin hub
+Destination hub staffing,Pre-alert destination hub; schedule first-wave sort & out-for-delivery
+Weather,Check forecast; book earlier linehaul departure; notify customer proactively
+Route / lane,Use earliest linehaul departure on the lane; consider routing via nearest primary hub
+Carrier,Escalate to carrier account manager; move to own-fleet capacity if available
+Service promise,"Confirm promise is achievable; if not, set expectation with customer now"
+Hub volume,Smooth load: move to earlier sort wave or overflow hub
+Shipment & timing,Late-day pickup: flag for next first-wave departure
+None notable,Monitor only

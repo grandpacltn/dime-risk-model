@@ -1,0 +1,11 @@
+Hub_ID,Hub_Name,City,Province,Region,Hub_Type,Sort_Capacity_Per_Day,Opening_Year
+HB01,Toronto Hub,Toronto,Ontario,Central,Primary,3200,2011
+HB02,Montreal Hub,Montreal,Quebec,East,Primary,2600,2012
+HB03,Vancouver Hub,Vancouver,British Columbia,West,Primary,2400,2013
+HB04,Calgary Hub,Calgary,Alberta,Prairies,Primary,1900,2014
+HB05,Edmonton Hub,Edmonton,Alberta,Prairies,Regional,1100,2016
+HB06,Winnipeg Hub,Winnipeg,Manitoba,Prairies,Regional,900,2015
+HB07,Ottawa Hub,Ottawa,Ontario,Central,Regional,1000,2017
+HB08,Halifax Hub,Halifax,Nova Scotia,Atlantic,Regional,650,2018
+HB09,Saskatoon Hub,Saskatoon,Saskatchewan,Prairies,Regional,500,2019
+HB10,Quebec City Hub,Quebec City,Quebec,East,Regional,600,2018

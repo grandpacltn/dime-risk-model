@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+openpyxl
+ipykernel
+fastapi
+uvicorn

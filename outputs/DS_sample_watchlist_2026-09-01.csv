@@ -1,0 +1,10 @@
+Shipment_ID,pickup_dt,Origin_Hub,Destination_Hub,Service_Level,Carrier_ID,risk_score,risk_band,driver_1,driver_2,recommended_action
+SH-0007863,2026-09-01 18:39:00,Toronto Hub,Calgary Hub,Express,CR02,99.8,High,Route / lane,Destination hub staffing,Use earliest linehaul departure on the lane; consider routing via nearest primary hub
+SH-0007865,2026-09-01 16:07:00,Vancouver Hub,Calgary Hub,Standard,CR04,99.4,High,Destination hub staffing,Service promise,Pre-alert destination hub; schedule first-wave sort & out-for-delivery
+SH-0007825,2026-09-01 16:24:00,Toronto Hub,Winnipeg Hub,Standard,CR04,99.1,High,Destination hub staffing,Route / lane,Pre-alert destination hub; schedule first-wave sort & out-for-delivery
+SH-0007861,2026-09-01 11:32:00,Toronto Hub,Calgary Hub,Express,CR05,98.6,High,Route / lane,Destination hub staffing,Use earliest linehaul departure on the lane; consider routing via nearest primary hub
+SH-0007859,2026-09-01 08:32:00,Toronto Hub,Calgary Hub,Express,CR04,98.5,High,Route / lane,Destination hub staffing,Use earliest linehaul departure on the lane; consider routing via nearest primary hub
+SH-0007834,2026-09-01 12:24:00,Vancouver Hub,Calgary Hub,Standard,CR06,97.3,High,Destination hub staffing,Service promise,Pre-alert destination hub; schedule first-wave sort & out-for-delivery
+SH-0007828,2026-09-01 08:34:00,Toronto Hub,Calgary Hub,Standard,CR04,94.6,High,Route / lane,Destination hub staffing,Use earliest linehaul departure on the lane; consider routing via nearest primary hub
+SH-0007853,2026-09-01 13:26:00,Calgary Hub,Toronto Hub,Standard,CR01,92.3,Medium,Route / lane,Origin hub staffing,Use earliest linehaul departure on the lane; consider routing via nearest primary hub
+SH-0007830,2026-09-01 08:14:00,Winnipeg Hub,Toronto Hub,Standard,CR06,87.4,Medium,Route / lane,Origin hub staffing,Use earliest linehaul departure on the lane; consider routing via nearest primary hub

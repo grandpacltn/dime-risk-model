@@ -1,0 +1,913 @@
+Customer_ID,Customer_Segment,Account_Type,Home_Hub_ID,Onboarding_Date
+CU00001,E-commerce Merchant,Pay-as-you-go,HB05,2024-09-03
+CU00002,SME,Pay-as-you-go,HB01,2025-07-25
+CU00003,Retail Chain,Contract,HB10,2024-05-04
+CU00004,Retail Chain,Contract,HB09,2019-06-14
+CU00005,Retail Chain,Contract,HB02,2022-01-16
+CU00006,Individual Sender,Pay-as-you-go,HB03,2018-05-04
+CU00007,Enterprise B2B,Contract,HB03,2025-05-03
+CU00008,E-commerce Merchant,Pay-as-you-go,HB03,2021-12-14
+CU00009,SME,Contract,HB02,2025-04-06
+CU00010,E-commerce Merchant,Pay-as-you-go,HB01,2018-11-29
+CU00011,Enterprise B2B,Contract,HB09,2018-02-02
+CU00012,Enterprise B2B,Contract,HB05,2020-11-24
+CU00013,SME,Pay-as-you-go,HB10,2020-05-19
+CU00014,Individual Sender,Pay-as-you-go,HB05,2024-05-16
+CU00015,SME,Contract,HB02,2020-02-05
+CU00016,Individual Sender,Pay-as-you-go,HB06,2021-03-18
+CU00017,Retail Chain,Contract,HB02,2025-05-10
+CU00018,Retail Chain,Pay-as-you-go,HB10,2019-11-29
+CU00019,E-commerce Merchant,Contract,HB03,2023-01-05
+CU00020,E-commerce Merchant,Pay-as-you-go,HB03,2022-01-05
+CU00021,SME,Contract,HB05,2020-06-05
+CU00022,Retail Chain,Contract,HB02,2019-06-01
+CU00023,SME,Pay-as-you-go,HB03,2022-04-07
+CU00024,E-commerce Merchant,Pay-as-you-go,HB02,2020-08-25
+CU00025,Retail Chain,Contract,HB01,2022-02-27
+CU00026,Retail Chain,Pay-as-you-go,HB04,2025-05-04
+CU00027,E-commerce Merchant,Contract,HB04,2018-09-22
+CU00028,SME,Contract,HB02,2019-09-23
+CU00029,Retail Chain,Contract,HB02,2021-07-09
+CU00030,E-commerce Merchant,Contract,HB01,2024-03-25
+CU00031,E-commerce Merchant,Contract,HB02,2020-02-02
+CU00032,Individual Sender,Pay-as-you-go,HB05,2025-01-24
+CU00033,Individual Sender,Pay-as-you-go,HB03,2018-02-02
+CU00034,SME,Pay-as-you-go,HB01,2025-08-16
+CU00035,Retail Chain,Contract,HB01,2019-05-14
+CU00036,Enterprise B2B,Pay-as-you-go,HB03,2018-01-02
+CU00037,SME,Contract,HB03,2022-06-02
+CU00038,Retail Chain,Pay-as-you-go,HB03,2018-01-10
+CU00039,Enterprise B2B,Contract,HB04,2022-07-21
+CU00040,Retail Chain,Contract,HB02,2019-01-17
+CU00041,SME,Pay-as-you-go,HB03,2023-07-28
+CU00042,Retail Chain,Pay-as-you-go,HB02,2022-08-05
+CU00043,E-commerce Merchant,Pay-as-you-go,HB04,2022-11-17
+CU00044,SME,Contract,HB01,2022-01-20
+CU00045,E-commerce Merchant,Contract,HB05,2023-01-12
+CU00046,SME,Contract,HB06,2024-06-18
+CU00047,SME,Contract,HB02,2024-03-21
+CU00048,E-commerce Merchant,Contract,HB01,2018-06-29
+CU00049,SME,Pay-as-you-go,HB05,2024-06-24
+CU00050,SME,Contract,HB04,2021-06-29
+CU00051,SME,Contract,HB06,2020-04-30
+CU00052,Retail Chain,Contract,HB01,2024-01-20
+CU00053,Retail Chain,Contract,HB04,2022-02-14
+CU00054,SME,Contract,HB03,2022-12-11
+CU00055,Retail Chain,Contract,HB01,2022-06-01
+CU00056,SME,Contract,HB04,2020-08-15
+CU00057,SME,Pay-as-you-go,HB03,2020-10-20
+CU00058,Retail Chain,Pay-as-you-go,HB06,2019-07-17
+CU00059,E-commerce Merchant,Contract,HB02,2024-03-29
+CU00060,Individual Sender,Pay-as-you-go,HB03,2021-03-01
+CU00061,SME,Pay-as-you-go,HB02,2020-05-19
+CU00062,Retail Chain,Contract,HB03,2019-03-11
+CU00063,SME,Contract,HB03,2024-06-16
+CU00064,E-commerce Merchant,Contract,HB01,2019-04-08
+CU00065,Enterprise B2B,Pay-as-you-go,HB09,2020-09-20
+CU00066,Enterprise B2B,Pay-as-you-go,HB07,2024-04-15
+CU00067,E-commerce Merchant,Contract,HB07,2020-11-15
+CU00068,Retail Chain,Contract,HB03,2018-06-11
+CU00069,SME,Pay-as-you-go,HB02,2022-04-10
+CU00070,Retail Chain,Contract,HB05,2024-06-20
+CU00071,SME,Contract,HB10,2023-05-04
+CU00072,Retail Chain,Pay-as-you-go,HB06,2019-01-22
+CU00073,Individual Sender,Pay-as-you-go,HB01,2024-01-16
+CU00074,Enterprise B2B,Contract,HB06,2019-04-16
+CU00075,Enterprise B2B,Contract,HB03,2025-05-10
+CU00076,SME,Contract,HB01,2018-09-19
+CU00077,E-commerce Merchant,Pay-as-you-go,HB02,2019-03-30
+CU00078,Enterprise B2B,Contract,HB08,2020-07-03
+CU00079,E-commerce Merchant,Contract,HB03,2019-04-28
+CU00080,E-commerce Merchant,Pay-as-you-go,HB05,2022-03-21
+CU00081,E-commerce Merchant,Pay-as-you-go,HB03,2018-07-21
+CU00082,SME,Pay-as-you-go,HB01,2021-05-17
+CU00083,SME,Contract,HB04,2020-08-01
+CU00084,E-commerce Merchant,Contract,HB02,2024-09-28
+CU00085,E-commerce Merchant,Contract,HB01,2024-01-27
+CU00086,SME,Pay-as-you-go,HB05,2022-11-21
+CU00087,SME,Contract,HB04,2024-12-16
+CU00088,SME,Pay-as-you-go,HB02,2020-09-17
+CU00089,SME,Pay-as-you-go,HB01,2022-02-08
+CU00090,Enterprise B2B,Pay-as-you-go,HB07,2021-05-27
+CU00091,Enterprise B2B,Contract,HB05,2019-03-17
+CU00092,E-commerce Merchant,Pay-as-you-go,HB01,2019-09-07
+CU00093,Enterprise B2B,Pay-as-you-go,HB06,2023-04-22
+CU00094,Individual Sender,Pay-as-you-go,HB03,2023-05-12
+CU00095,SME,Contract,HB06,2018-07-26
+CU00096,SME,Pay-as-you-go,HB07,2022-01-15
+CU00097,SME,Pay-as-you-go,HB01,2022-10-13
+CU00098,Enterprise B2B,Contract,HB03,2022-10-28
+CU00099,E-commerce Merchant,Contract,HB06,2020-02-24
+CU00100,SME,Contract,HB09,2018-03-29
+CU00101,Individual Sender,Pay-as-you-go,HB04,2019-07-02
+CU00102,E-commerce Merchant,Contract,HB04,2024-09-14
+CU00103,SME,Pay-as-you-go,HB09,2021-07-03
+CU00104,Retail Chain,Contract,HB01,2024-11-05
+CU00105,Individual Sender,Pay-as-you-go,HB04,2018-12-13
+CU00106,E-commerce Merchant,Contract,HB05,2023-07-18
+CU00107,SME,Pay-as-you-go,HB03,2021-12-15
+CU00108,Individual Sender,Pay-as-you-go,HB04,2018-08-24
+CU00109,SME,Pay-as-you-go,HB03,2022-07-22
+CU00110,Retail Chain,Contract,HB01,2020-08-29
+CU00111,SME,Pay-as-you-go,HB03,2021-07-09
+CU00112,Retail Chain,Contract,HB01,2020-02-08
+CU00113,SME,Contract,HB05,2018-12-15
+CU00114,E-commerce Merchant,Pay-as-you-go,HB08,2021-03-29
+CU00115,E-commerce Merchant,Contract,HB01,2024-12-16
+CU00116,E-commerce Merchant,Contract,HB08,2018-10-13
+CU00117,E-commerce Merchant,Pay-as-you-go,HB02,2023-12-28
+CU00118,SME,Contract,HB01,2019-10-02
+CU00119,E-commerce Merchant,Pay-as-you-go,HB02,2020-06-06
+CU00120,SME,Pay-as-you-go,HB03,2021-06-06
+CU00121,SME,Contract,HB07,2018-07-07
+CU00122,Enterprise B2B,Pay-as-you-go,HB04,2024-08-22
+CU00123,Retail Chain,Contract,HB01,2021-04-20
+CU00124,Retail Chain,Contract,HB01,2024-06-01
+CU00125,Retail Chain,Contract,HB05,2020-03-05
+CU00126,E-commerce Merchant,Contract,HB03,2022-12-31
+CU00127,SME,Pay-as-you-go,HB04,2018-12-09
+CU00128,Individual Sender,Pay-as-you-go,HB01,2018-03-04
+CU00129,Retail Chain,Pay-as-you-go,HB04,2019-10-10
+CU00130,SME,Pay-as-you-go,HB02,2021-10-25
+CU00131,Enterprise B2B,Contract,HB01,2021-06-22
+CU00132,SME,Pay-as-you-go,HB02,2025-02-20
+CU00133,SME,Contract,HB04,2020-06-04
+CU00134,Enterprise B2B,Pay-as-you-go,HB04,2019-11-20
+CU00135,E-commerce Merchant,Pay-as-you-go,HB02,2023-06-26
+CU00136,SME,Pay-as-you-go,HB03,2018-04-07
+CU00137,SME,Contract,HB02,2024-08-08
+CU00138,Individual Sender,Pay-as-you-go,HB03,2020-07-10
+CU00139,Retail Chain,Pay-as-you-go,HB06,2020-05-26
+CU00140,SME,Contract,HB04,2021-05-24
+CU00141,SME,Pay-as-you-go,HB03,2019-09-21
+CU00142,Retail Chain,Contract,HB01,2025-05-07
+CU00143,E-commerce Merchant,Contract,HB02,2019-03-05
+CU00144,Retail Chain,Pay-as-you-go,HB06,2025-07-25
+CU00145,Enterprise B2B,Pay-as-you-go,HB02,2021-09-26
+CU00146,E-commerce Merchant,Contract,HB05,2018-08-21
+CU00147,E-commerce Merchant,Contract,HB01,2020-03-13
+CU00148,Retail Chain,Contract,HB01,2022-10-16
+CU00149,E-commerce Merchant,Pay-as-you-go,HB07,2024-12-18
+CU00150,E-commerce Merchant,Pay-as-you-go,HB04,2021-01-22
+CU00151,Enterprise B2B,Contract,HB01,2020-03-26
+CU00152,Retail Chain,Contract,HB08,2023-05-22
+CU00153,SME,Pay-as-you-go,HB07,2020-08-15
+CU00154,E-commerce Merchant,Contract,HB04,2024-11-24
+CU00155,SME,Contract,HB02,2018-06-23
+CU00156,E-commerce Merchant,Contract,HB02,2023-10-12
+CU00157,Individual Sender,Pay-as-you-go,HB02,2022-01-28
+CU00158,Retail Chain,Pay-as-you-go,HB05,2021-06-25
+CU00159,E-commerce Merchant,Contract,HB01,2019-08-07
+CU00160,Individual Sender,Pay-as-you-go,HB06,2018-04-15
+CU00161,SME,Pay-as-you-go,HB10,2023-09-24
+CU00162,Retail Chain,Pay-as-you-go,HB05,2025-02-03
+CU00163,E-commerce Merchant,Pay-as-you-go,HB01,2022-05-11
+CU00164,Individual Sender,Pay-as-you-go,HB02,2025-03-02
+CU00165,Retail Chain,Pay-as-you-go,HB01,2021-01-02
+CU00166,E-commerce Merchant,Pay-as-you-go,HB04,2022-12-03
+CU00167,Enterprise B2B,Contract,HB02,2018-03-04
+CU00168,E-commerce Merchant,Contract,HB02,2024-10-15
+CU00169,E-commerce Merchant,Contract,HB01,2023-04-05
+CU00170,Retail Chain,Contract,HB04,2020-07-13
+CU00171,E-commerce Merchant,Contract,HB05,2019-06-25
+CU00172,Retail Chain,Pay-as-you-go,HB04,2020-09-04
+CU00173,SME,Contract,HB01,2021-02-19
+CU00174,Enterprise B2B,Pay-as-you-go,HB05,2025-05-29
+CU00175,Enterprise B2B,Contract,HB08,2022-12-03
+CU00176,E-commerce Merchant,Contract,HB08,2020-07-29
+CU00177,Individual Sender,Pay-as-you-go,HB10,2020-06-28
+CU00178,E-commerce Merchant,Contract,HB07,2021-06-25
+CU00179,Individual Sender,Pay-as-you-go,HB05,2024-04-30
+CU00180,E-commerce Merchant,Contract,HB01,2020-06-29
+CU00181,SME,Pay-as-you-go,HB10,2022-12-09
+CU00182,SME,Contract,HB02,2019-08-28
+CU00183,Individual Sender,Pay-as-you-go,HB03,2018-04-12
+CU00184,Enterprise B2B,Contract,HB09,2021-05-08
+CU00185,E-commerce Merchant,Contract,HB10,2019-04-09
+CU00186,SME,Pay-as-you-go,HB02,2023-10-10
+CU00187,SME,Contract,HB09,2022-10-07
+CU00188,E-commerce Merchant,Contract,HB01,2023-08-30
+CU00189,SME,Contract,HB02,2022-05-14
+CU00190,Retail Chain,Pay-as-you-go,HB01,2018-05-13
+CU00191,E-commerce Merchant,Pay-as-you-go,HB05,2024-08-13
+CU00192,SME,Contract,HB01,2020-07-05
+CU00193,Retail Chain,Contract,HB04,2024-01-20
+CU00194,SME,Contract,HB03,2024-03-10
+CU00195,SME,Contract,HB02,2021-08-23
+CU00196,SME,Contract,HB05,2024-05-17
+CU00197,Enterprise B2B,Pay-as-you-go,HB04,2020-09-14
+CU00198,E-commerce Merchant,Contract,HB02,2020-07-03
+CU00199,E-commerce Merchant,Pay-as-you-go,HB02,2019-06-14
+CU00200,Retail Chain,Contract,HB07,2024-02-19
+CU00201,Individual Sender,Pay-as-you-go,HB04,2020-08-02
+CU00202,SME,Pay-as-you-go,HB10,2023-07-13
+CU00203,E-commerce Merchant,Contract,HB01,2020-10-01
+CU00204,SME,Pay-as-you-go,HB10,2020-09-05
+CU00205,Individual Sender,Pay-as-you-go,HB09,2019-04-16
+CU00206,Individual Sender,Pay-as-you-go,HB08,2022-01-31
+CU00207,E-commerce Merchant,Contract,HB03,2021-06-05
+CU00208,E-commerce Merchant,Contract,HB06,2019-04-29
+CU00209,Enterprise B2B,Contract,HB03,2022-12-20
+CU00210,Individual Sender,Pay-as-you-go,HB07,2018-03-24
+CU00211,E-commerce Merchant,Pay-as-you-go,HB02,2021-06-14
+CU00212,SME,Pay-as-you-go,HB06,2019-09-14
+CU00213,E-commerce Merchant,Contract,HB01,2018-11-12
+CU00214,Retail Chain,Pay-as-you-go,HB02,2022-05-30
+CU00215,E-commerce Merchant,Pay-as-you-go,HB03,2018-01-18
+CU00216,E-commerce Merchant,Contract,HB01,2023-12-19
+CU00217,E-commerce Merchant,Contract,HB02,2020-03-27
+CU00218,Enterprise B2B,Contract,HB05,2025-01-01
+CU00219,SME,Contract,HB05,2019-01-12
+CU00220,E-commerce Merchant,Pay-as-you-go,HB07,2024-10-30
+CU00221,Retail Chain,Pay-as-you-go,HB08,2023-07-25
+CU00222,SME,Contract,HB02,2018-05-11
+CU00223,SME,Pay-as-you-go,HB05,2020-06-07
+CU00224,SME,Contract,HB01,2024-08-04
+CU00225,Retail Chain,Contract,HB05,2019-11-10
+CU00226,Retail Chain,Contract,HB01,2018-10-20
+CU00227,SME,Contract,HB01,2023-05-26
+CU00228,Enterprise B2B,Pay-as-you-go,HB07,2018-08-21
+CU00229,SME,Pay-as-you-go,HB05,2022-04-28
+CU00230,Enterprise B2B,Contract,HB02,2020-05-23
+CU00231,E-commerce Merchant,Pay-as-you-go,HB05,2020-08-08
+CU00232,E-commerce Merchant,Pay-as-you-go,HB02,2020-03-27
+CU00233,Individual Sender,Pay-as-you-go,HB04,2019-09-09
+CU00234,SME,Pay-as-you-go,HB06,2024-06-23
+CU00235,SME,Pay-as-you-go,HB01,2019-06-13
+CU00236,Retail Chain,Contract,HB02,2020-12-08
+CU00237,E-commerce Merchant,Contract,HB02,2018-03-16
+CU00238,SME,Pay-as-you-go,HB05,2020-03-28
+CU00239,Retail Chain,Contract,HB02,2021-11-16
+CU00240,Retail Chain,Contract,HB04,2022-02-17
+CU00241,Individual Sender,Pay-as-you-go,HB06,2024-05-21
+CU00242,Enterprise B2B,Pay-as-you-go,HB02,2025-03-25
+CU00243,Enterprise B2B,Pay-as-you-go,HB02,2022-09-30
+CU00244,SME,Contract,HB01,2020-02-28
+CU00245,E-commerce Merchant,Pay-as-you-go,HB03,2020-10-26
+CU00246,E-commerce Merchant,Pay-as-you-go,HB03,2024-05-05
+CU00247,SME,Contract,HB05,2022-03-21
+CU00248,E-commerce Merchant,Contract,HB04,2023-08-02
+CU00249,E-commerce Merchant,Contract,HB07,2025-03-19
+CU00250,E-commerce Merchant,Pay-as-you-go,HB07,2021-08-06
+CU00251,Enterprise B2B,Contract,HB01,2023-07-17
+CU00252,E-commerce Merchant,Pay-as-you-go,HB04,2023-09-17
+CU00253,E-commerce Merchant,Pay-as-you-go,HB05,2024-05-06
+CU00254,Enterprise B2B,Pay-as-you-go,HB03,2021-10-24
+CU00255,SME,Pay-as-you-go,HB02,2021-12-11
+CU00256,SME,Contract,HB01,2023-05-19
+CU00257,Retail Chain,Contract,HB06,2021-06-20
+CU00258,Enterprise B2B,Contract,HB01,2020-09-15
+CU00259,Enterprise B2B,Contract,HB03,2019-11-04
+CU00260,SME,Contract,HB10,2021-08-23
+CU00261,Enterprise B2B,Contract,HB05,2021-12-07
+CU00262,SME,Contract,HB01,2019-08-13
+CU00263,Retail Chain,Contract,HB07,2021-02-05
+CU00264,Individual Sender,Pay-as-you-go,HB04,2020-06-01
+CU00265,SME,Contract,HB06,2023-07-15
+CU00266,E-commerce Merchant,Pay-as-you-go,HB02,2025-08-12
+CU00267,SME,Contract,HB09,2018-12-20
+CU00268,E-commerce Merchant,Pay-as-you-go,HB05,2022-07-30
+CU00269,Individual Sender,Pay-as-you-go,HB02,2019-06-09
+CU00270,SME,Pay-as-you-go,HB02,2022-10-22
+CU00271,E-commerce Merchant,Contract,HB01,2019-03-26
+CU00272,Enterprise B2B,Pay-as-you-go,HB01,2020-07-02
+CU00273,Enterprise B2B,Pay-as-you-go,HB01,2025-06-08
+CU00274,SME,Contract,HB01,2022-09-16
+CU00275,Retail Chain,Pay-as-you-go,HB07,2020-03-27
+CU00276,SME,Contract,HB04,2019-12-22
+CU00277,E-commerce Merchant,Pay-as-you-go,HB03,2021-07-04
+CU00278,E-commerce Merchant,Contract,HB03,2020-11-14
+CU00279,Retail Chain,Contract,HB09,2025-03-07
+CU00280,Retail Chain,Contract,HB03,2025-07-04
+CU00281,Individual Sender,Pay-as-you-go,HB03,2019-06-18
+CU00282,E-commerce Merchant,Pay-as-you-go,HB01,2023-11-14
+CU00283,E-commerce Merchant,Contract,HB01,2024-03-12
+CU00284,SME,Contract,HB01,2021-04-24
+CU00285,Enterprise B2B,Pay-as-you-go,HB04,2020-02-15
+CU00286,Individual Sender,Pay-as-you-go,HB04,2022-04-16
+CU00287,SME,Pay-as-you-go,HB03,2018-05-18
+CU00288,Enterprise B2B,Pay-as-you-go,HB05,2020-05-18
+CU00289,SME,Pay-as-you-go,HB01,2022-12-25
+CU00290,Individual Sender,Pay-as-you-go,HB04,2023-05-24
+CU00291,Retail Chain,Contract,HB09,2018-01-10
+CU00292,Retail Chain,Contract,HB04,2020-03-28
+CU00293,Enterprise B2B,Pay-as-you-go,HB06,2018-09-28
+CU00294,Retail Chain,Contract,HB03,2024-06-16
+CU00295,SME,Contract,HB01,2021-03-17
+CU00296,SME,Pay-as-you-go,HB10,2025-04-03
+CU00297,E-commerce Merchant,Contract,HB02,2021-09-03
+CU00298,E-commerce Merchant,Contract,HB01,2023-02-18
+CU00299,SME,Contract,HB04,2020-08-26
+CU00300,SME,Contract,HB01,2019-07-18
+CU00301,SME,Contract,HB02,2025-07-28
+CU00302,Retail Chain,Contract,HB04,2021-05-10
+CU00303,E-commerce Merchant,Pay-as-you-go,HB01,2018-11-23
+CU00304,SME,Pay-as-you-go,HB07,2020-03-20
+CU00305,E-commerce Merchant,Contract,HB02,2018-06-12
+CU00306,Retail Chain,Pay-as-you-go,HB04,2020-10-26
+CU00307,SME,Contract,HB05,2019-08-10
+CU00308,Retail Chain,Pay-as-you-go,HB03,2019-03-31
+CU00309,Retail Chain,Contract,HB08,2022-05-08
+CU00310,E-commerce Merchant,Pay-as-you-go,HB06,2022-08-20
+CU00311,E-commerce Merchant,Pay-as-you-go,HB04,2025-04-28
+CU00312,Individual Sender,Pay-as-you-go,HB04,2020-06-27
+CU00313,SME,Contract,HB06,2019-04-03
+CU00314,Enterprise B2B,Contract,HB01,2019-04-11
+CU00315,Individual Sender,Pay-as-you-go,HB07,2019-12-30
+CU00316,E-commerce Merchant,Contract,HB02,2025-03-14
+CU00317,Retail Chain,Contract,HB01,2021-12-31
+CU00318,SME,Contract,HB02,2018-03-23
+CU00319,E-commerce Merchant,Pay-as-you-go,HB02,2021-01-23
+CU00320,E-commerce Merchant,Contract,HB10,2025-08-27
+CU00321,Individual Sender,Pay-as-you-go,HB02,2021-06-06
+CU00322,Individual Sender,Pay-as-you-go,HB02,2018-10-19
+CU00323,Retail Chain,Pay-as-you-go,HB07,2019-01-10
+CU00324,SME,Contract,HB06,2021-05-27
+CU00325,SME,Contract,HB03,2020-06-30
+CU00326,SME,Contract,HB07,2021-09-22
+CU00327,Retail Chain,Pay-as-you-go,HB01,2022-11-19
+CU00328,Retail Chain,Contract,HB05,2023-09-07
+CU00329,Enterprise B2B,Pay-as-you-go,HB01,2022-12-13
+CU00330,Individual Sender,Pay-as-you-go,HB01,2025-01-04
+CU00331,Retail Chain,Contract,HB09,2019-10-25
+CU00332,Enterprise B2B,Pay-as-you-go,HB10,2020-12-15
+CU00333,Retail Chain,Contract,HB04,2019-04-22
+CU00334,SME,Pay-as-you-go,HB03,2023-05-31
+CU00335,SME,Contract,HB07,2019-10-31
+CU00336,Retail Chain,Contract,HB03,2018-03-11
+CU00337,Individual Sender,Pay-as-you-go,HB04,2024-04-04
+CU00338,Retail Chain,Contract,HB01,2018-03-10
+CU00339,Enterprise B2B,Contract,HB03,2019-10-26
+CU00340,Enterprise B2B,Contract,HB01,2020-07-29
+CU00341,Enterprise B2B,Pay-as-you-go,HB02,2021-09-24
+CU00342,Enterprise B2B,Pay-as-you-go,HB02,2020-12-15
+CU00343,E-commerce Merchant,Pay-as-you-go,HB05,2018-02-24
+CU00344,SME,Contract,HB04,2020-12-15
+CU00345,SME,Pay-as-you-go,HB07,2024-09-22
+CU00346,SME,Pay-as-you-go,HB08,2021-03-21
+CU00347,SME,Contract,HB01,2020-04-30
+CU00348,E-commerce Merchant,Contract,HB10,2022-10-05
+CU00349,E-commerce Merchant,Contract,HB07,2024-02-14
+CU00350,Individual Sender,Pay-as-you-go,HB02,2019-09-01
+CU00351,E-commerce Merchant,Contract,HB04,2023-07-07
+CU00352,SME,Contract,HB01,2020-11-30
+CU00353,E-commerce Merchant,Pay-as-you-go,HB02,2019-02-19
+CU00354,Retail Chain,Pay-as-you-go,HB02,2020-07-17
+CU00355,E-commerce Merchant,Contract,HB03,2021-12-06
+CU00356,SME,Pay-as-you-go,HB01,2025-08-11
+CU00357,E-commerce Merchant,Contract,HB10,2024-05-30
+CU00358,Retail Chain,Contract,HB08,2019-04-18
+CU00359,E-commerce Merchant,Contract,HB03,2021-07-03
+CU00360,SME,Contract,HB07,2018-05-27
+CU00361,SME,Pay-as-you-go,HB03,2021-10-02
+CU00362,E-commerce Merchant,Pay-as-you-go,HB02,2019-06-09
+CU00363,Individual Sender,Pay-as-you-go,HB04,2018-10-18
+CU00364,Individual Sender,Pay-as-you-go,HB01,2023-07-22
+CU00365,Enterprise B2B,Contract,HB04,2025-02-10
+CU00366,Retail Chain,Contract,HB07,2019-04-18
+CU00367,Individual Sender,Pay-as-you-go,HB01,2024-05-29
+CU00368,E-commerce Merchant,Contract,HB01,2022-07-10
+CU00369,Enterprise B2B,Pay-as-you-go,HB02,2021-08-16
+CU00370,E-commerce Merchant,Contract,HB01,2023-03-15
+CU00371,Retail Chain,Pay-as-you-go,HB01,2019-10-20
+CU00372,E-commerce Merchant,Contract,HB06,2020-02-14
+CU00373,Individual Sender,Pay-as-you-go,HB02,2023-04-13
+CU00374,SME,Contract,HB05,2024-04-28
+CU00375,Enterprise B2B,Pay-as-you-go,HB02,2019-08-02
+CU00376,E-commerce Merchant,Pay-as-you-go,HB03,2025-04-11
+CU00377,Enterprise B2B,Contract,HB05,2023-12-28
+CU00378,Retail Chain,Contract,HB08,2019-12-18
+CU00379,E-commerce Merchant,Contract,HB03,2023-05-10
+CU00380,SME,Pay-as-you-go,HB02,2020-08-19
+CU00381,E-commerce Merchant,Pay-as-you-go,HB04,2021-01-11
+CU00382,SME,Pay-as-you-go,HB02,2022-03-11
+CU00383,Retail Chain,Pay-as-you-go,HB02,2018-08-12
+CU00384,E-commerce Merchant,Contract,HB01,2020-07-24
+CU00385,Retail Chain,Pay-as-you-go,HB02,2018-04-20
+CU00386,Retail Chain,Contract,HB04,2024-09-14
+CU00387,E-commerce Merchant,Pay-as-you-go,HB04,2018-01-29
+CU00388,Enterprise B2B,Contract,HB09,2025-08-01
+CU00389,SME,Pay-as-you-go,HB02,2024-04-26
+CU00390,E-commerce Merchant,Contract,HB05,2021-08-17
+CU00391,Individual Sender,Pay-as-you-go,HB04,2021-04-29
+CU00392,Retail Chain,Contract,HB09,2023-04-13
+CU00393,SME,Contract,HB10,2021-02-28
+CU00394,Retail Chain,Contract,HB03,2018-06-03
+CU00395,SME,Pay-as-you-go,HB03,2020-06-11
+CU00396,SME,Pay-as-you-go,HB07,2023-04-10
+CU00397,E-commerce Merchant,Contract,HB01,2025-04-20
+CU00398,Individual Sender,Pay-as-you-go,HB05,2019-05-29
+CU00399,SME,Pay-as-you-go,HB07,2025-03-21
+CU00400,SME,Pay-as-you-go,HB08,2021-02-28
+CU00401,E-commerce Merchant,Pay-as-you-go,HB01,2018-05-21
+CU00402,E-commerce Merchant,Pay-as-you-go,HB04,2025-08-28
+CU00403,Retail Chain,Pay-as-you-go,HB03,2024-06-05
+CU00404,E-commerce Merchant,Pay-as-you-go,HB01,2019-07-02
+CU00405,E-commerce Merchant,Pay-as-you-go,HB06,2019-05-12
+CU00406,SME,Pay-as-you-go,HB03,2024-03-31
+CU00407,Retail Chain,Contract,HB04,2022-03-04
+CU00408,SME,Contract,HB02,2018-07-05
+CU00409,E-commerce Merchant,Pay-as-you-go,HB02,2024-05-27
+CU00410,SME,Contract,HB06,2024-06-10
+CU00411,E-commerce Merchant,Pay-as-you-go,HB07,2021-02-09
+CU00412,Individual Sender,Pay-as-you-go,HB01,2018-09-14
+CU00413,Enterprise B2B,Pay-as-you-go,HB03,2020-06-11
+CU00414,SME,Contract,HB01,2018-01-30
+CU00415,Retail Chain,Pay-as-you-go,HB01,2018-04-10
+CU00416,E-commerce Merchant,Pay-as-you-go,HB01,2018-09-20
+CU00417,Individual Sender,Pay-as-you-go,HB06,2018-07-18
+CU00418,SME,Pay-as-you-go,HB06,2023-07-07
+CU00419,E-commerce Merchant,Pay-as-you-go,HB03,2022-10-25
+CU00420,SME,Pay-as-you-go,HB01,2020-09-18
+CU00421,E-commerce Merchant,Contract,HB01,2023-07-23
+CU00422,Retail Chain,Pay-as-you-go,HB01,2019-03-11
+CU00423,SME,Contract,HB08,2024-05-06
+CU00424,Individual Sender,Pay-as-you-go,HB02,2023-09-30
+CU00425,E-commerce Merchant,Pay-as-you-go,HB01,2022-12-18
+CU00426,E-commerce Merchant,Contract,HB08,2023-01-19
+CU00427,Retail Chain,Contract,HB08,2025-08-07
+CU00428,E-commerce Merchant,Pay-as-you-go,HB03,2018-09-14
+CU00429,Enterprise B2B,Contract,HB02,2023-12-04
+CU00430,Enterprise B2B,Contract,HB02,2022-06-07
+CU00431,SME,Pay-as-you-go,HB04,2021-10-14
+CU00432,E-commerce Merchant,Pay-as-you-go,HB02,2021-08-08
+CU00433,E-commerce Merchant,Pay-as-you-go,HB02,2024-07-13
+CU00434,Enterprise B2B,Pay-as-you-go,HB08,2024-10-05
+CU00435,E-commerce Merchant,Contract,HB01,2019-08-09
+CU00436,E-commerce Merchant,Contract,HB01,2024-09-08
+CU00437,Individual Sender,Pay-as-you-go,HB01,2024-07-20
+CU00438,Retail Chain,Contract,HB01,2021-04-09
+CU00439,Retail Chain,Contract,HB01,2020-01-10
+CU00440,Retail Chain,Contract,HB08,2022-04-01
+CU00441,SME,Contract,HB09,2024-07-13
+CU00442,Retail Chain,Contract,HB10,2021-01-25
+CU00443,Individual Sender,Pay-as-you-go,HB02,2023-11-27
+CU00444,SME,Contract,HB10,2019-08-18
+CU00445,E-commerce Merchant,Pay-as-you-go,HB08,2024-10-17
+CU00446,E-commerce Merchant,Contract,HB02,2023-06-24
+CU00447,Individual Sender,Pay-as-you-go,HB04,2021-06-23
+CU00448,E-commerce Merchant,Contract,HB04,2023-03-17
+CU00449,SME,Contract,HB01,2019-10-27
+CU00450,SME,Contract,HB06,2018-09-07
+CU00451,Enterprise B2B,Contract,HB04,2018-01-09
+CU00452,E-commerce Merchant,Contract,HB02,2024-03-28
+CU00453,E-commerce Merchant,Contract,HB05,2023-05-31
+CU00454,SME,Contract,HB03,2025-01-02
+CU00455,Retail Chain,Contract,HB01,2025-07-02
+CU00456,E-commerce Merchant,Pay-as-you-go,HB03,2021-02-25
+CU00457,Enterprise B2B,Contract,HB01,2019-06-21
+CU00458,SME,Contract,HB03,2020-06-08
+CU00459,E-commerce Merchant,Pay-as-you-go,HB02,2019-08-18
+CU00460,E-commerce Merchant,Pay-as-you-go,HB01,2019-08-22
+CU00461,Individual Sender,Pay-as-you-go,HB01,2025-07-22
+CU00462,SME,Contract,HB01,2024-01-16
+CU00463,Enterprise B2B,Contract,HB05,2020-12-16
+CU00464,SME,Pay-as-you-go,HB07,2019-07-04
+CU00465,E-commerce Merchant,Pay-as-you-go,HB02,2024-01-03
+CU00466,E-commerce Merchant,Pay-as-you-go,HB03,2024-07-19
+CU00467,Retail Chain,Contract,HB08,2024-07-31
+CU00468,SME,Contract,HB02,2020-08-01
+CU00469,E-commerce Merchant,Pay-as-you-go,HB04,2020-03-18
+CU00470,Retail Chain,Contract,HB05,2019-07-12
+CU00471,Retail Chain,Pay-as-you-go,HB04,2019-11-13
+CU00472,SME,Pay-as-you-go,HB10,2025-08-22
+CU00473,E-commerce Merchant,Contract,HB01,2020-04-20
+CU00474,Individual Sender,Pay-as-you-go,HB01,2024-07-28
+CU00475,Retail Chain,Contract,HB10,2019-09-12
+CU00476,Individual Sender,Pay-as-you-go,HB04,2020-09-11
+CU00477,Individual Sender,Pay-as-you-go,HB02,2021-02-17
+CU00478,Enterprise B2B,Pay-as-you-go,HB09,2019-10-02
+CU00479,E-commerce Merchant,Contract,HB08,2021-06-07
+CU00480,Individual Sender,Pay-as-you-go,HB07,2023-03-24
+CU00481,E-commerce Merchant,Contract,HB01,2022-05-09
+CU00482,Retail Chain,Pay-as-you-go,HB03,2022-08-29
+CU00483,E-commerce Merchant,Pay-as-you-go,HB07,2023-06-08
+CU00484,SME,Contract,HB03,2024-05-11
+CU00485,E-commerce Merchant,Contract,HB05,2025-05-21
+CU00486,Enterprise B2B,Pay-as-you-go,HB07,2022-09-10
+CU00487,E-commerce Merchant,Contract,HB05,2018-03-19
+CU00488,SME,Pay-as-you-go,HB02,2021-02-14
+CU00489,Individual Sender,Pay-as-you-go,HB05,2020-07-31
+CU00490,E-commerce Merchant,Pay-as-you-go,HB09,2021-04-04
+CU00491,SME,Contract,HB03,2020-02-28
+CU00492,SME,Pay-as-you-go,HB02,2020-05-06
+CU00493,Individual Sender,Pay-as-you-go,HB04,2023-03-01
+CU00494,SME,Contract,HB02,2019-09-09
+CU00495,Individual Sender,Pay-as-you-go,HB02,2022-05-10
+CU00496,Individual Sender,Pay-as-you-go,HB02,2020-09-01
+CU00497,SME,Contract,HB07,2023-07-20
+CU00498,Retail Chain,Pay-as-you-go,HB05,2023-04-11
+CU00499,E-commerce Merchant,Contract,HB07,2025-07-07
+CU00500,E-commerce Merchant,Pay-as-you-go,HB01,2025-08-21
+CU00501,Individual Sender,Pay-as-you-go,HB01,2024-10-02
+CU00502,E-commerce Merchant,Pay-as-you-go,HB08,2024-09-16
+CU00503,Enterprise B2B,Pay-as-you-go,HB04,2020-06-27
+CU00504,Retail Chain,Contract,HB09,2019-08-01
+CU00505,E-commerce Merchant,Contract,HB03,2018-06-09
+CU00506,E-commerce Merchant,Contract,HB01,2024-01-14
+CU00507,Retail Chain,Contract,HB04,2025-08-23
+CU00508,E-commerce Merchant,Contract,HB01,2018-12-26
+CU00509,Retail Chain,Contract,HB02,2018-02-22
+CU00510,Individual Sender,Pay-as-you-go,HB03,2024-10-08
+CU00511,Retail Chain,Contract,HB06,2025-08-30
+CU00512,SME,Pay-as-you-go,HB04,2020-01-22
+CU00513,Enterprise B2B,Contract,HB04,2018-06-13
+CU00514,E-commerce Merchant,Contract,HB03,2021-09-18
+CU00515,SME,Pay-as-you-go,HB09,2021-07-31
+CU00516,Enterprise B2B,Contract,HB10,2019-02-20
+CU00517,SME,Contract,HB03,2022-09-29
+CU00518,SME,Contract,HB04,2021-11-06
+CU00519,SME,Pay-as-you-go,HB01,2020-04-10
+CU00520,E-commerce Merchant,Contract,HB06,2025-05-08
+CU00521,SME,Contract,HB05,2024-01-20
+CU00522,Enterprise B2B,Contract,HB01,2024-08-21
+CU00523,Enterprise B2B,Pay-as-you-go,HB01,2021-08-29
+CU00524,SME,Pay-as-you-go,HB01,2020-12-21
+CU00525,Retail Chain,Contract,HB03,2020-06-24
+CU00526,SME,Pay-as-you-go,HB04,2018-09-23
+CU00527,Enterprise B2B,Pay-as-you-go,HB01,2024-10-30
+CU00528,Enterprise B2B,Pay-as-you-go,HB09,2022-09-08
+CU00529,E-commerce Merchant,Pay-as-you-go,HB01,2021-08-17
+CU00530,Enterprise B2B,Pay-as-you-go,HB01,2023-07-24
+CU00531,SME,Contract,HB06,2019-08-16
+CU00532,Individual Sender,Pay-as-you-go,HB04,2024-12-11
+CU00533,E-commerce Merchant,Pay-as-you-go,HB07,2024-11-28
+CU00534,Enterprise B2B,Contract,HB08,2023-10-20
+CU00535,Individual Sender,Pay-as-you-go,HB10,2019-02-17
+CU00536,E-commerce Merchant,Contract,HB04,2024-10-28
+CU00537,SME,Contract,HB04,2020-05-11
+CU00538,E-commerce Merchant,Contract,HB01,2023-09-04
+CU00539,SME,Contract,HB03,2020-09-21
+CU00540,SME,Contract,HB02,2020-10-31
+CU00541,SME,Contract,HB01,2022-02-17
+CU00542,Individual Sender,Pay-as-you-go,HB04,2025-06-24
+CU00543,Individual Sender,Pay-as-you-go,HB01,2021-10-08
+CU00544,E-commerce Merchant,Pay-as-you-go,HB04,2020-02-20
+CU00545,Individual Sender,Pay-as-you-go,HB10,2025-07-03
+CU00546,SME,Pay-as-you-go,HB03,2021-08-03
+CU00547,E-commerce Merchant,Pay-as-you-go,HB04,2022-10-06
+CU00548,Retail Chain,Contract,HB01,2022-10-14
+CU00549,SME,Pay-as-you-go,HB02,2024-05-07
+CU00550,Individual Sender,Pay-as-you-go,HB01,2022-08-22
+CU00551,Enterprise B2B,Contract,HB02,2018-11-14
+CU00552,E-commerce Merchant,Pay-as-you-go,HB01,2023-04-02
+CU00553,Retail Chain,Contract,HB03,2020-10-28
+CU00554,Individual Sender,Pay-as-you-go,HB06,2022-05-27
+CU00555,SME,Contract,HB05,2019-06-15
+CU00556,Individual Sender,Pay-as-you-go,HB10,2018-12-24
+CU00557,SME,Contract,HB08,2021-03-03
+CU00558,E-commerce Merchant,Pay-as-you-go,HB05,2024-03-22
+CU00559,SME,Contract,HB06,2024-11-09
+CU00560,SME,Contract,HB04,2023-05-18
+CU00561,Enterprise B2B,Contract,HB01,2019-09-25
+CU00562,Retail Chain,Contract,HB06,2019-02-08
+CU00563,E-commerce Merchant,Pay-as-you-go,HB04,2019-09-09
+CU00564,SME,Contract,HB09,2023-01-07
+CU00565,Retail Chain,Pay-as-you-go,HB01,2023-10-09
+CU00566,SME,Contract,HB09,2019-10-04
+CU00567,Enterprise B2B,Contract,HB01,2018-12-19
+CU00568,SME,Contract,HB01,2021-12-14
+CU00569,SME,Pay-as-you-go,HB04,2022-08-26
+CU00570,Enterprise B2B,Contract,HB02,2021-07-07
+CU00571,SME,Contract,HB03,2024-06-08
+CU00572,Enterprise B2B,Contract,HB02,2019-05-24
+CU00573,SME,Contract,HB01,2023-12-28
+CU00574,SME,Contract,HB07,2021-02-10
+CU00575,E-commerce Merchant,Contract,HB06,2020-08-17
+CU00576,E-commerce Merchant,Contract,HB02,2020-04-17
+CU00577,SME,Pay-as-you-go,HB02,2021-04-21
+CU00578,E-commerce Merchant,Pay-as-you-go,HB06,2023-09-06
+CU00579,E-commerce Merchant,Pay-as-you-go,HB03,2025-01-10
+CU00580,SME,Contract,HB05,2018-05-29
+CU00581,SME,Contract,HB08,2023-02-13
+CU00582,E-commerce Merchant,Contract,HB07,2020-06-10
+CU00583,E-commerce Merchant,Pay-as-you-go,HB04,2022-01-12
+CU00584,SME,Contract,HB06,2018-03-20
+CU00585,Retail Chain,Contract,HB01,2018-10-13
+CU00586,SME,Contract,HB07,2022-11-18
+CU00587,E-commerce Merchant,Contract,HB02,2018-09-04
+CU00588,Individual Sender,Pay-as-you-go,HB03,2025-01-14
+CU00589,E-commerce Merchant,Contract,HB04,2023-02-16
+CU00590,Retail Chain,Contract,HB02,2022-02-09
+CU00591,Retail Chain,Pay-as-you-go,HB07,2024-10-16
+CU00592,SME,Contract,HB04,2025-02-08
+CU00593,Enterprise B2B,Pay-as-you-go,HB09,2023-04-22
+CU00594,E-commerce Merchant,Pay-as-you-go,HB02,2022-08-24
+CU00595,E-commerce Merchant,Contract,HB05,2020-05-29
+CU00596,E-commerce Merchant,Contract,HB01,2024-04-29
+CU00597,Individual Sender,Pay-as-you-go,HB01,2018-10-26
+CU00598,Retail Chain,Contract,HB03,2021-11-13
+CU00599,Enterprise B2B,Contract,HB08,2022-09-20
+CU00600,E-commerce Merchant,Pay-as-you-go,HB03,2024-08-14
+CU00601,SME,Contract,HB04,2021-04-10
+CU00602,Individual Sender,Pay-as-you-go,HB09,2018-10-07
+CU00603,SME,Contract,HB01,2019-01-20
+CU00604,Retail Chain,Pay-as-you-go,HB07,2021-09-19
+CU00605,Individual Sender,Pay-as-you-go,HB06,2021-11-07
+CU00606,SME,Contract,HB05,2020-03-17
+CU00607,Enterprise B2B,Pay-as-you-go,HB02,2018-08-02
+CU00608,E-commerce Merchant,Contract,HB07,2019-12-30
+CU00609,SME,Pay-as-you-go,HB10,2023-05-29
+CU00610,SME,Contract,HB03,2022-06-08
+CU00611,Enterprise B2B,Contract,HB03,2019-06-17
+CU00612,E-commerce Merchant,Pay-as-you-go,HB05,2018-11-29
+CU00613,Individual Sender,Pay-as-you-go,HB03,2025-03-27
+CU00614,SME,Contract,HB01,2024-12-20
+CU00615,Individual Sender,Pay-as-you-go,HB08,2022-03-16
+CU00616,SME,Contract,HB05,2020-06-27
+CU00617,Retail Chain,Contract,HB03,2023-03-10
+CU00618,Individual Sender,Pay-as-you-go,HB03,2018-07-27
+CU00619,E-commerce Merchant,Contract,HB04,2020-05-04
+CU00620,E-commerce Merchant,Contract,HB02,2019-10-15
+CU00621,SME,Contract,HB04,2020-09-28
+CU00622,Individual Sender,Pay-as-you-go,HB01,2020-10-12
+CU00623,Individual Sender,Pay-as-you-go,HB03,2025-08-23
+CU00624,Retail Chain,Pay-as-you-go,HB06,2021-02-02
+CU00625,SME,Pay-as-you-go,HB01,2022-05-30
+CU00626,SME,Pay-as-you-go,HB05,2018-02-04
+CU00627,E-commerce Merchant,Contract,HB05,2018-05-17
+CU00628,Individual Sender,Pay-as-you-go,HB05,2019-06-11
+CU00629,Enterprise B2B,Pay-as-you-go,HB01,2021-02-13
+CU00630,Retail Chain,Pay-as-you-go,HB07,2022-02-04
+CU00631,E-commerce Merchant,Contract,HB02,2024-11-24
+CU00632,SME,Pay-as-you-go,HB01,2020-01-22
+CU00633,Individual Sender,Pay-as-you-go,HB01,2022-10-01
+CU00634,SME,Contract,HB04,2020-09-24
+CU00635,Enterprise B2B,Contract,HB05,2021-11-02
+CU00636,Enterprise B2B,Contract,HB04,2023-03-05
+CU00637,SME,Contract,HB08,2024-08-24
+CU00638,SME,Contract,HB03,2023-09-20
+CU00639,E-commerce Merchant,Pay-as-you-go,HB01,2019-11-02
+CU00640,Retail Chain,Contract,HB02,2022-02-15
+CU00641,Individual Sender,Pay-as-you-go,HB01,2020-09-26
+CU00642,Retail Chain,Contract,HB05,2021-03-21
+CU00643,E-commerce Merchant,Contract,HB06,2023-12-28
+CU00644,E-commerce Merchant,Pay-as-you-go,HB03,2021-04-05
+CU00645,E-commerce Merchant,Contract,HB02,2021-06-18
+CU00646,SME,Contract,HB03,2020-04-10
+CU00647,Enterprise B2B,Pay-as-you-go,HB05,2021-03-09
+CU00648,Retail Chain,Pay-as-you-go,HB01,2025-08-05
+CU00649,Individual Sender,Pay-as-you-go,HB03,2020-08-30
+CU00650,E-commerce Merchant,Contract,HB02,2018-12-24
+CU00651,Individual Sender,Pay-as-you-go,HB06,2018-01-06
+CU00652,Enterprise B2B,Contract,HB03,2024-02-19
+CU00653,SME,Contract,HB03,2019-01-03
+CU00654,Retail Chain,Pay-as-you-go,HB03,2020-04-15
+CU00655,Enterprise B2B,Contract,HB02,2018-07-12
+CU00656,E-commerce Merchant,Contract,HB07,2024-08-10
+CU00657,Enterprise B2B,Contract,HB01,2018-08-22
+CU00658,Enterprise B2B,Contract,HB02,2025-03-03
+CU00659,Enterprise B2B,Pay-as-you-go,HB02,2022-11-01
+CU00660,Enterprise B2B,Contract,HB01,2022-10-14
+CU00661,SME,Contract,HB05,2021-02-01
+CU00662,SME,Pay-as-you-go,HB01,2024-05-29
+CU00663,SME,Contract,HB04,2019-02-13
+CU00664,Retail Chain,Pay-as-you-go,HB05,2024-08-09
+CU00665,Enterprise B2B,Contract,HB02,2025-07-30
+CU00666,E-commerce Merchant,Pay-as-you-go,HB02,2020-06-21
+CU00667,E-commerce Merchant,Contract,HB03,2022-11-06
+CU00668,Enterprise B2B,Contract,HB02,2018-09-16
+CU00669,Enterprise B2B,Pay-as-you-go,HB02,2019-05-23
+CU00670,E-commerce Merchant,Contract,HB04,2025-05-13
+CU00671,Enterprise B2B,Pay-as-you-go,HB02,2021-12-22
+CU00672,Individual Sender,Pay-as-you-go,HB05,2023-08-29
+CU00673,Individual Sender,Pay-as-you-go,HB02,2022-02-19
+CU00674,SME,Contract,HB07,2024-09-10
+CU00675,Retail Chain,Pay-as-you-go,HB09,2020-05-06
+CU00676,E-commerce Merchant,Contract,HB05,2018-01-24
+CU00677,Retail Chain,Contract,HB02,2023-06-13
+CU00678,Retail Chain,Contract,HB04,2023-12-10
+CU00679,E-commerce Merchant,Contract,HB06,2024-04-29
+CU00680,E-commerce Merchant,Contract,HB02,2023-12-10
+CU00681,E-commerce Merchant,Pay-as-you-go,HB04,2018-07-03
+CU00682,SME,Pay-as-you-go,HB01,2023-09-10
+CU00683,Individual Sender,Pay-as-you-go,HB03,2023-03-04
+CU00684,SME,Pay-as-you-go,HB03,2025-08-18
+CU00685,SME,Pay-as-you-go,HB02,2020-12-07
+CU00686,Individual Sender,Pay-as-you-go,HB02,2025-02-07
+CU00687,Individual Sender,Pay-as-you-go,HB01,2021-11-23
+CU00688,Retail Chain,Contract,HB01,2024-10-26
+CU00689,SME,Contract,HB01,2021-07-19
+CU00690,Enterprise B2B,Pay-as-you-go,HB01,2020-10-15
+CU00691,E-commerce Merchant,Contract,HB10,2023-07-26
+CU00692,SME,Contract,HB01,2019-05-05
+CU00693,Individual Sender,Pay-as-you-go,HB03,2022-04-18
+CU00694,Retail Chain,Pay-as-you-go,HB10,2021-06-03
+CU00695,SME,Pay-as-you-go,HB03,2023-10-02
+CU00696,Individual Sender,Pay-as-you-go,HB07,2018-02-10
+CU00697,Individual Sender,Pay-as-you-go,HB02,2024-06-10
+CU00698,SME,Contract,HB09,2022-09-04
+CU00699,SME,Contract,HB03,2023-08-03
+CU00700,SME,Contract,HB04,2020-07-11
+CU00701,Retail Chain,Pay-as-you-go,HB02,2019-09-29
+CU00702,E-commerce Merchant,Contract,HB01,2018-01-16
+CU00703,Enterprise B2B,Contract,HB01,2025-02-02
+CU00704,Retail Chain,Pay-as-you-go,HB02,2025-03-22
+CU00705,E-commerce Merchant,Contract,HB04,2018-10-10
+CU00706,E-commerce Merchant,Pay-as-you-go,HB04,2021-03-26
+CU00707,Retail Chain,Contract,HB05,2024-12-10
+CU00708,SME,Pay-as-you-go,HB03,2024-08-08
+CU00709,SME,Contract,HB01,2022-04-10
+CU00710,Retail Chain,Pay-as-you-go,HB04,2022-03-21
+CU00711,E-commerce Merchant,Pay-as-you-go,HB01,2018-09-17
+CU00712,Enterprise B2B,Pay-as-you-go,HB09,2020-12-05
+CU00713,E-commerce Merchant,Contract,HB06,2019-04-26
+CU00714,Enterprise B2B,Pay-as-you-go,HB04,2019-08-30
+CU00715,E-commerce Merchant,Pay-as-you-go,HB01,2019-09-11
+CU00716,SME,Pay-as-you-go,HB03,2023-07-05
+CU00717,Individual Sender,Pay-as-you-go,HB01,2019-04-02
+CU00718,SME,Pay-as-you-go,HB10,2019-07-06
+CU00719,SME,Pay-as-you-go,HB03,2020-02-12
+CU00720,E-commerce Merchant,Pay-as-you-go,HB04,2025-03-04
+CU00721,Individual Sender,Pay-as-you-go,HB01,2021-10-21
+CU00722,SME,Pay-as-you-go,HB03,2024-05-22
+CU00723,Enterprise B2B,Contract,HB01,2022-04-19
+CU00724,Enterprise B2B,Contract,HB04,2022-03-14
+CU00725,Individual Sender,Pay-as-you-go,HB10,2019-10-16
+CU00726,Individual Sender,Pay-as-you-go,HB03,2023-08-06
+CU00727,Enterprise B2B,Contract,HB05,2025-04-06
+CU00728,SME,Contract,HB01,2019-10-10
+CU00729,SME,Pay-as-you-go,HB02,2018-11-24
+CU00730,SME,Pay-as-you-go,HB01,2021-10-11
+CU00731,SME,Contract,HB01,2025-02-01
+CU00732,SME,Contract,HB01,2023-09-15
+CU00733,SME,Contract,HB04,2025-03-27
+CU00734,E-commerce Merchant,Contract,HB03,2020-01-12
+CU00735,E-commerce Merchant,Contract,HB04,2022-04-26
+CU00736,Retail Chain,Contract,HB04,2021-01-09
+CU00737,E-commerce Merchant,Pay-as-you-go,HB02,2023-01-26
+CU00738,SME,Contract,HB07,2025-04-01
+CU00739,Enterprise B2B,Contract,HB03,2023-10-13
+CU00740,E-commerce Merchant,Pay-as-you-go,HB07,2021-05-12
+CU00741,Individual Sender,Pay-as-you-go,HB06,2018-11-21
+CU00742,Retail Chain,Contract,HB05,2018-11-29
+CU00743,SME,Pay-as-you-go,HB03,2021-02-06
+CU00744,E-commerce Merchant,Contract,HB07,2020-08-10
+CU00745,SME,Contract,HB05,2024-11-07
+CU00746,SME,Pay-as-you-go,HB05,2019-09-03
+CU00747,Individual Sender,Pay-as-you-go,HB01,2018-08-16
+CU00748,E-commerce Merchant,Pay-as-you-go,HB03,2018-01-05
+CU00749,SME,Contract,HB04,2024-09-10
+CU00750,Individual Sender,Pay-as-you-go,HB01,2025-05-16
+CU00751,SME,Contract,HB03,2019-09-27
+CU00752,E-commerce Merchant,Pay-as-you-go,HB04,2021-02-27
+CU00753,Individual Sender,Pay-as-you-go,HB02,2020-02-05
+CU00754,E-commerce Merchant,Pay-as-you-go,HB02,2021-06-23
+CU00755,E-commerce Merchant,Contract,HB05,2018-03-13
+CU00756,E-commerce Merchant,Contract,HB01,2018-04-15
+CU00757,Individual Sender,Pay-as-you-go,HB01,2020-10-29
+CU00758,Individual Sender,Pay-as-you-go,HB09,2020-10-09
+CU00759,Enterprise B2B,Contract,HB05,2018-02-23
+CU00760,Individual Sender,Pay-as-you-go,HB04,2018-09-17
+CU00761,Enterprise B2B,Contract,HB06,2023-12-02
+CU00762,Enterprise B2B,Pay-as-you-go,HB02,2018-06-19
+CU00763,SME,Contract,HB05,2018-12-18
+CU00764,SME,Contract,HB04,2022-04-14
+CU00765,Enterprise B2B,Contract,HB02,2024-04-06
+CU00766,SME,Pay-as-you-go,HB02,2024-11-26
+CU00767,E-commerce Merchant,Contract,HB03,2021-04-11
+CU00768,Enterprise B2B,Contract,HB01,2019-12-09
+CU00769,E-commerce Merchant,Contract,HB05,2023-07-30
+CU00770,SME,Contract,HB08,2022-01-26
+CU00771,Enterprise B2B,Contract,HB08,2019-04-17
+CU00772,SME,Pay-as-you-go,HB04,2021-04-02
+CU00773,SME,Pay-as-you-go,HB02,2021-10-03
+CU00774,SME,Contract,HB01,2022-11-03
+CU00775,E-commerce Merchant,Pay-as-you-go,HB04,2020-02-01
+CU00776,SME,Contract,HB02,2025-01-19
+CU00777,SME,Contract,HB02,2023-12-02
+CU00778,SME,Contract,HB04,2019-03-09
+CU00779,Individual Sender,Pay-as-you-go,HB01,2020-01-24
+CU00780,Enterprise B2B,Contract,HB04,2022-08-13
+CU00781,SME,Pay-as-you-go,HB05,2024-03-30
+CU00782,SME,Contract,HB01,2024-09-17
+CU00783,Individual Sender,Pay-as-you-go,HB04,2022-03-21
+CU00784,SME,Contract,HB05,2022-07-17
+CU00785,E-commerce Merchant,Contract,HB03,2020-06-11
+CU00786,Individual Sender,Pay-as-you-go,HB02,2020-07-06
+CU00787,Individual Sender,Pay-as-you-go,HB01,2020-03-07
+CU00788,Enterprise B2B,Pay-as-you-go,HB09,2018-07-04
+CU00789,E-commerce Merchant,Contract,HB03,2022-10-24
+CU00790,SME,Contract,HB01,2022-02-20
+CU00791,E-commerce Merchant,Contract,HB01,2021-01-09
+CU00792,SME,Contract,HB02,2021-12-19
+CU00793,Retail Chain,Contract,HB07,2022-07-21
+CU00794,E-commerce Merchant,Contract,HB01,2021-01-03
+CU00795,Enterprise B2B,Pay-as-you-go,HB05,2021-10-24
+CU00796,SME,Contract,HB08,2020-08-12
+CU00797,Retail Chain,Pay-as-you-go,HB03,2025-04-09
+CU00798,Individual Sender,Pay-as-you-go,HB03,2018-08-13
+CU00799,E-commerce Merchant,Contract,HB01,2020-01-09
+CU00800,E-commerce Merchant,Pay-as-you-go,HB02,2020-09-05
+CU00801,Individual Sender,Pay-as-you-go,HB03,2024-06-24
+CU00802,SME,Contract,HB05,2022-04-19
+CU00803,Individual Sender,Pay-as-you-go,HB03,2018-07-02
+CU00804,Retail Chain,Contract,HB07,2025-04-30
+CU00805,E-commerce Merchant,Pay-as-you-go,HB05,2020-08-24
+CU00806,Retail Chain,Contract,HB04,2024-06-05
+CU00807,SME,Pay-as-you-go,HB03,2020-01-06
+CU00808,Individual Sender,Pay-as-you-go,HB04,2020-07-26
+CU00809,Enterprise B2B,Contract,HB03,2024-09-13
+CU00810,Enterprise B2B,Pay-as-you-go,HB03,2024-07-10
+CU00811,Retail Chain,Contract,HB02,2018-02-24
+CU00812,Individual Sender,Pay-as-you-go,HB01,2021-04-15
+CU00813,Enterprise B2B,Contract,HB10,2021-04-12
+CU00814,E-commerce Merchant,Contract,HB01,2020-05-16
+CU00815,E-commerce Merchant,Contract,HB01,2022-02-28
+CU00816,E-commerce Merchant,Pay-as-you-go,HB01,2021-08-21
+CU00817,Individual Sender,Pay-as-you-go,HB03,2021-10-27
+CU00818,Individual Sender,Pay-as-you-go,HB03,2020-08-11
+CU00819,E-commerce Merchant,Contract,HB02,2020-07-16
+CU00820,Enterprise B2B,Contract,HB05,2020-05-01
+CU00821,E-commerce Merchant,Pay-as-you-go,HB02,2024-06-22
+CU00822,SME,Pay-as-you-go,HB01,2024-03-28
+CU00823,E-commerce Merchant,Pay-as-you-go,HB03,2021-01-26
+CU00824,Individual Sender,Pay-as-you-go,HB03,2022-05-28
+CU00825,E-commerce Merchant,Contract,HB03,2022-03-20
+CU00826,SME,Contract,HB02,2025-06-18
+CU00827,Retail Chain,Contract,HB03,2018-01-16
+CU00828,SME,Contract,HB02,2023-01-15
+CU00829,Enterprise B2B,Contract,HB01,2021-12-09
+CU00830,Retail Chain,Pay-as-you-go,HB02,2025-06-12
+CU00831,Enterprise B2B,Contract,HB04,2023-03-06
+CU00832,Retail Chain,Contract,HB10,2022-01-17
+CU00833,Retail Chain,Contract,HB03,2020-03-22
+CU00834,E-commerce Merchant,Pay-as-you-go,HB03,2022-05-16
+CU00835,E-commerce Merchant,Contract,HB02,2024-09-28
+CU00836,E-commerce Merchant,Pay-as-you-go,HB03,2025-08-04
+CU00837,Individual Sender,Pay-as-you-go,HB08,2019-04-22
+CU00838,E-commerce Merchant,Contract,HB01,2024-08-29
+CU00839,SME,Contract,HB03,2018-05-25
+CU00840,SME,Contract,HB09,2020-04-16
+CU00841,SME,Pay-as-you-go,HB05,2025-02-03
+CU00842,Retail Chain,Pay-as-you-go,HB04,2020-11-29
+CU00843,E-commerce Merchant,Pay-as-you-go,HB04,2025-03-15
+CU00844,E-commerce Merchant,Pay-as-you-go,HB01,2023-11-19
+CU00845,SME,Contract,HB04,2021-05-21
+CU00846,Enterprise B2B,Pay-as-you-go,HB02,2022-02-01
+CU00847,SME,Pay-as-you-go,HB01,2023-06-04
+CU00848,Retail Chain,Pay-as-you-go,HB03,2018-04-22
+CU00849,Individual Sender,Pay-as-you-go,HB03,2019-04-18
+CU00850,E-commerce Merchant,Contract,HB05,2025-07-14
+CU00851,SME,Contract,HB04,2020-11-28
+CU00852,Enterprise B2B,Pay-as-you-go,HB02,2021-12-11
+CU00853,Retail Chain,Contract,HB04,2022-05-06
+CU00854,Retail Chain,Pay-as-you-go,HB03,2019-09-13
+CU00855,Retail Chain,Contract,HB03,2020-12-29
+CU00856,SME,Contract,HB04,2023-04-22
+CU00857,Enterprise B2B,Pay-as-you-go,HB03,2018-05-19
+CU00858,SME,Contract,HB04,2024-03-20
+CU00859,Retail Chain,Contract,HB08,2023-04-25
+CU00860,Retail Chain,Contract,HB04,2020-08-27
+CU00861,SME,Contract,HB04,2018-07-02
+CU00862,SME,Pay-as-you-go,HB02,2023-06-13
+CU00863,E-commerce Merchant,Pay-as-you-go,HB02,2024-03-10
+CU00864,SME,Contract,HB01,2020-01-14
+CU00865,SME,Contract,HB04,2023-06-14
+CU00866,E-commerce Merchant,Pay-as-you-go,HB02,2024-02-17
+CU00867,Individual Sender,Pay-as-you-go,HB02,2023-03-17
+CU00868,E-commerce Merchant,Contract,HB09,2021-08-09
+CU00869,E-commerce Merchant,Contract,HB02,2020-06-12
+CU00870,SME,Pay-as-you-go,HB02,2020-04-29
+CU00871,Individual Sender,Pay-as-you-go,HB02,2025-05-23
+CU00872,SME,Contract,HB04,2018-02-07
+CU00873,SME,Contract,HB03,2025-08-22
+CU00874,E-commerce Merchant,Contract,HB04,2020-08-10
+CU00875,SME,Contract,HB02,2022-08-24
+CU00876,SME,Contract,HB09,2018-08-06
+CU00877,E-commerce Merchant,Pay-as-you-go,HB02,2018-07-03
+CU00878,Individual Sender,Pay-as-you-go,HB01,2020-12-04
+CU00879,E-commerce Merchant,Pay-as-you-go,HB04,2020-11-24
+CU00880,Retail Chain,Contract,HB08,2022-05-23
+CU00881,Retail Chain,Contract,HB01,2022-10-10
+CU00882,SME,Contract,HB01,2023-05-16
+CU00883,Individual Sender,Pay-as-you-go,HB01,2022-01-28
+CU00884,Individual Sender,Pay-as-you-go,HB08,2020-12-27
+CU00885,E-commerce Merchant,Contract,HB03,2022-10-16
+CU00886,E-commerce Merchant,Pay-as-you-go,HB06,2022-08-05
+CU00887,Retail Chain,Contract,HB10,2022-10-16
+CU00888,Retail Chain,Pay-as-you-go,HB06,2021-10-05
+CU00889,SME,Contract,HB04,2020-11-15
+CU00890,SME,Contract,HB02,2023-11-17
+CU00891,Retail Chain,Pay-as-you-go,HB01,2020-01-22
+CU00892,SME,Contract,HB02,2022-07-04
+CU00893,Retail Chain,Contract,HB01,2022-05-11
+CU00894,Individual Sender,Pay-as-you-go,HB07,2021-05-10
+CU00895,SME,Pay-as-you-go,HB06,2021-09-02
+CU00896,Individual Sender,Pay-as-you-go,HB05,2022-11-23
+CU00897,Enterprise B2B,Pay-as-you-go,HB04,2021-08-18
+CU00898,SME,Contract,HB04,2020-03-25
+CU00899,SME,Contract,HB03,2019-07-17
+CU00900,Individual Sender,Pay-as-you-go,HB01,2024-12-19
+CU00312,INDIVIDUAL SENDER,Pay-as-you-go,HB04,2020-06-27
+CU00199,E-COMMERCE MERCHANT,Pay-as-you-go,HB02,2019-06-14
+CU00858,SME,Contract,HB04,2024-03-20
+CU00179,INDIVIDUAL SENDER,Pay-as-you-go,HB05,2024-04-30
+CU00825,E-COMMERCE MERCHANT,Contract,HB03,2022-03-20
+CU00845,SME,Contract,HB04,2021-05-21
+CU00431,SME,Pay-as-you-go,HB04,2021-10-14
+CU00029,RETAIL CHAIN,Contract,HB02,2021-07-09
+CU00117,E-COMMERCE MERCHANT,Pay-as-you-go,HB02,2023-12-28
+CU00343,E-COMMERCE MERCHANT,Pay-as-you-go,HB05,2018-02-24
+CU00007,ENTERPRISE B2B,Contract,HB03,2025-05-03
+CU00341,ENTERPRISE B2B,Pay-as-you-go,HB02,2021-09-24

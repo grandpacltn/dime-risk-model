@@ -1,0 +1,41 @@
+Lane_ID,Origin_Hub_ID,Destination_Hub_ID,Distance_km,Corridor,Standard_Promised_Days,Typical_Linehaul_Mode
+LN001,HB01,HB02,615,Ontario-Quebec,2,Truck
+LN002,HB02,HB01,615,Ontario-Quebec,2,Truck
+LN003,HB01,HB07,429,Ontario-Quebec,1,Truck
+LN004,HB07,HB01,429,Ontario-Quebec,1,Truck
+LN005,HB02,HB07,203,Ontario-Quebec,1,Truck
+LN006,HB07,HB02,203,Ontario-Quebec,1,Truck
+LN007,HB02,HB10,284,Ontario-Quebec,1,Truck
+LN008,HB10,HB02,284,Ontario-Quebec,1,Truck
+LN009,HB01,HB03,4098,Trans-Canada Long-Haul,4,Rail + Truck
+LN010,HB03,HB01,4098,Trans-Canada Long-Haul,4,Rail + Truck
+LN011,HB01,HB04,3308,Trans-Canada Long-Haul,4,Rail + Truck
+LN012,HB04,HB01,3308,Trans-Canada Long-Haul,4,Rail + Truck
+LN013,HB01,HB05,3301,Trans-Canada Long-Haul,4,Rail + Truck
+LN014,HB05,HB01,3301,Trans-Canada Long-Haul,4,Rail + Truck
+LN015,HB01,HB06,1849,Trans-Canada Long-Haul,3,Truck
+LN016,HB06,HB01,1849,Trans-Canada Long-Haul,3,Truck
+LN017,HB03,HB04,822,West-Prairie,2,Truck
+LN018,HB04,HB03,822,West-Prairie,2,Truck
+LN019,HB04,HB05,343,Prairie,1,Truck
+LN020,HB05,HB04,343,Prairie,1,Truck
+LN021,HB04,HB06,1467,Prairie,3,Truck
+LN022,HB06,HB04,1467,Prairie,3,Truck
+LN023,HB06,HB09,867,Prairie,2,Truck
+LN024,HB09,HB06,867,Prairie,2,Truck
+LN025,HB05,HB09,591,Prairie,2,Truck
+LN026,HB09,HB05,591,Prairie,2,Truck
+LN027,HB02,HB08,964,Atlantic,2,Truck
+LN028,HB08,HB02,964,Atlantic,2,Truck
+LN029,HB01,HB08,1542,Atlantic,3,Truck
+LN030,HB08,HB01,1542,Atlantic,3,Truck
+LN031,HB03,HB05,998,West-Prairie,2,Truck
+LN032,HB05,HB03,998,West-Prairie,2,Truck
+LN033,HB07,HB10,462,Ontario-Quebec,2,Truck
+LN034,HB10,HB07,462,Ontario-Quebec,2,Truck
+LN035,HB06,HB01,1849,Trans-Canada Long-Haul,3,Truck
+LN036,HB01,HB06,1849,Trans-Canada Long-Haul,3,Truck
+LN037,HB04,HB09,640,Prairie,2,Truck
+LN038,HB09,HB04,640,Prairie,2,Truck
+LN039,HB10,HB08,780,Atlantic,2,Truck
+LN040,HB08,HB10,780,Atlantic,2,Truck

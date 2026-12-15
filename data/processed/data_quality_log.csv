@@ -1,0 +1,4 @@
+step,rows_before,rows_after,removed
+Remove duplicate shipments,9029,9004,25
+Keep Delivered shipments with a delivery time,9004,8586,418
+Remove impossible records (delivered before pickup),8586,8574,12

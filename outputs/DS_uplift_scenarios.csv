@@ -1,0 +1,7 @@
+scenario,watchlist,late_caught,assumed_save_rate,on_time_uplift_pts,on_time_after_%,late_avoided_per_1000_shipments
+Conservative,High only (top 10%),0.35,0.2,1.87,75.3,18.74
+Conservative,High + Medium (top 20%),0.65,0.2,3.45,76.87,34.48
+Central,High only (top 10%),0.35,0.35,3.28,76.7,32.79
+Central,High + Medium (top 20%),0.65,0.35,6.03,79.46,60.34
+Optimistic,High only (top 10%),0.35,0.5,4.68,78.11,46.84
+Optimistic,High + Medium (top 20%),0.65,0.5,8.62,82.04,86.21

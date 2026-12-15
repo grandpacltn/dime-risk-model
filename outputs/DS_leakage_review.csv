@@ -1,0 +1,17 @@
+Field,Reason,Decision
+"Service level, promised days",Known at booking,USE
+"Lane distance, corridor, linehaul mode",Fixed reference data,USE
+Origin / destination hub,Fixed reference data,USE
+Carrier,Assigned at pickup,USE
+"Weight, parcel count",Known at pickup,USE
+"Pickup hour, day of week",Known at pickup,USE
+Weather on pickup day,Same-day forecast available (actuals as proxy),USE (assumption)
+"Staffing + overtime, PREVIOUS week",Last week's figures are final,USE (lagged)
+"Pickups at origin, previous 7 days",Uses only past pickups,USE (lagged)
+Staffing for the CURRENT week,Not final until week ends,EXCLUDE - leakage
+"Delivery time, delivery status",This IS the outcome,EXCLUDE - leakage
+Scan events after pickup,Happen after the decision,EXCLUDE - leakage
+"Delay reason, hours late",Only recorded for late shipments,EXCLUDE - leakage
+Load_Batch_ID,"System code, no business meaning",EXCLUDE
+"Driver ID, driver experience",Would score individual drivers,EXCLUDE - fairness
+"Customer segment, account type",Checked for fairness only,EXCLUDE - fairness

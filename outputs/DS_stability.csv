@@ -1,0 +1,4 @@
+month,late_rate,AUC_trained_Jan_Jun,AUC_retrained_to_prev_month
+7,0.214,0.949,0.949
+8,0.266,0.941,0.949
+9,0.318,0.94,0.955
