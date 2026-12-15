@@ -1,6 +1,12 @@
 # Dime Logistics: Late-Delivery Risk Model
 
-**Role:** Data Scientist (Consultant)  ·  **Engagement:** 3 weeks  ·  **Stack:** Python, pandas, scikit-learn, FastAPI
+**Role:** Data Scientist (Consultant)  ·  **Engagement:** 3 weeks  ·  **Stack:** Python, pandas, scikit-learn, FastAPI, AWS Elastic Beanstalk, Amazon CloudFront
+
+## Live demo
+**Web app:** https://d14up85yaly3pg.cloudfront.net
+**API docs:** https://d14up85yaly3pg.cloudfront.net/docs
+
+Enter a shipment as it is picked up, or load a sample September 2026 shipment, to get its risk score, risk band, top risk drivers and the recommended supervisor action. Deployed on AWS Elastic Beanstalk (Python 3.12, single instance) behind Amazon CloudFront for HTTPS.
 
 ## Engagement overview
 Dime Logistics, a Canadian intercity courier operating 10 hubs and 40 lanes, saw on-time delivery fall from **86% in Q1 2026 to 73% in Q3 2026**. Existing reporting showed only network-wide averages, so managers could not see which hubs, lanes or handoffs were driving the decline. Leadership suspected winter weather and contracted carriers, but this had not been tested.
@@ -12,7 +18,7 @@ I worked as the Data Scientist in a cross-functional consulting team spanning fo
 | Project Management | Plan, budget, risks, executive presentation |
 | Business Analysis | KPI definitions, stakeholder requirements, supervisor workflow |
 | Data Analysis | Data preparation, root-cause analysis, Power BI dashboard |
-| **Data Science (me)** | **Risk target, predictive model, validation, explained risk scores, uplift estimates** |
+| **Data Science (me)** | **Risk target, predictive model, validation, explained risk scores, uplift estimates, scoring app** |
 
 **Client deliverables:** a performance dashboard, a daily at-risk shipment watchlist, and a costed improvement recommendation for leadership.
 
@@ -21,6 +27,7 @@ I worked as the Data Scientist in a cross-functional consulting team spanning fo
 2. **Build a baseline and a candidate model:** predict late-delivery risk at the moment of pickup.
 3. **Validate the model:** leakage, stability, fairness and explainability.
 4. **Deliver explained risk scores and an intervention framework:** scores, reasons and actions for the supervisor watchlist, plus uplift assumptions for the cost-benefit case.
+5. **Package the model as a web app and API**, deployed on AWS.
 
 ## Key findings
 - **The decline was concentrated, not network-wide.** Calgary (12% → 62% late) and Winnipeg (27% → 66% late) drove most of it, while several hubs improved.
@@ -31,7 +38,7 @@ I worked as the Data Scientist in a cross-functional consulting team spanning fo
 
 ### 1. Data preparation and target definition
 - Cleaned 10 operational extracts (~9,000 shipments, Jan–Sep 2026): duplicates, mixed date formats, inconsistent categories, impossible records. Every step was logged.
-- **Target:** late = delivered after **18:00 local time** on the promised date. Validated by reproducing the client's reported figures exactly (85.9% on time in Q1, 73.4% in Q3).
+- **Target:** late = delivered after **18:00 local time** on the promised date. Validated by reproducing the client's reported figures (85.9% on time in Q1, 73.4% in Q3).
 - **Time zones:** source timestamps carried no offset. Reading them as hub-local reproduces the reported KPIs (a UTC reading does not), consistent with evaluating SLA cutoffs in local time.
 
 ### 2. Decision-time features (no leakage)
@@ -78,15 +85,18 @@ Uplift = late rate × share of late shipments caught × intervention save rate (
 
 **Recommendation:** the watchlist limits day-to-day impact, but reaching the 90% target requires **restoring staffing at Calgary and Winnipeg**. The two should be pursued together, with a pilot to measure the true save rate.
 
-## Scoring API (proof of concept)
-The model is wrapped in a **FastAPI** service, so operational systems could request a score for each shipment at pickup. It accepts ISO 8601 timestamps with a time zone (e.g. UTC) and converts them to the origin hub's local time.
+## Web app and scoring API
+The model is served by a **FastAPI** application with a web interface for supervisors and a JSON API for operational systems. Timestamps can be sent in ISO 8601 with a time zone (e.g. UTC) and are converted to the origin hub's local time.
 
-```bash
-uvicorn app:app --reload
-# open http://127.0.0.1:8000/docs
-```
+| Endpoint | Purpose |
+|---|---|
+| `GET /` | Web app: check a shipment's delivery risk |
+| `POST /predict` | Score one shipment |
+| `POST /predict_batch` | Score several shipments |
+| `GET /health` | Service and model status |
+| `GET /docs` | Interactive API documentation |
 
-**Request: `POST /predict`**
+**Example request: `POST /predict`**
 ```json
 {
   "shipment_id": "SH-0007863",
@@ -110,7 +120,6 @@ uvicorn app:app --reload
   "recommended_action": "Use earliest linehaul departure on the lane; consider routing via nearest primary hub"
 }
 ```
-Endpoints: `GET /health`, `POST /predict`, `POST /predict_batch`.
 
 ## Repository structure
 ```
@@ -126,18 +135,30 @@ dime-risk-model/
 │   └── 05_validation_scoring.ipynb  # validation, risk scores, interventions, uplift
 ├── models/                   # saved model + feature metadata and risk-band cut-offs
 ├── outputs/                  # charts and result tables
-├── dime_features.py          # shared feature engineering (notebooks + API)
-├── app.py                    # FastAPI scoring service
+├── static/index.html         # web interface
+├── dime_features.py          # shared feature engineering (notebooks + app)
+├── app.py                    # FastAPI application
+├── Procfile                  # start command for AWS Elastic Beanstalk
 └── requirements.txt
 ```
 
-## How to run
+## Run locally
 ```bash
 python -m venv .venv
 .venv\Scripts\Activate.ps1      # Windows  (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
+uvicorn app:app --reload
 ```
-Run the notebooks in order (01 → 05), then start the API with `uvicorn app:app --reload`.
+Open http://127.0.0.1:8000. To reproduce the analysis, run the notebooks in order (01 → 05); notebook 04 saves the model to `models/`.
+
+## Deployment
+Deployed to **AWS Elastic Beanstalk** (Python 3.12 platform, single instance) from a source bundle of this repository:
+```bash
+git archive --format=zip -o dime-deploy.zip HEAD
+```
+The `Procfile` starts the app with `uvicorn app:app --host 0.0.0.0 --port 8000`. Package versions are pinned in `requirements.txt` to match the environment the model was trained in.
+
+Served over **HTTPS through an Amazon CloudFront distribution** in front of the Elastic Beanstalk environment (HTTP-only origin, caching disabled, all HTTP methods forwarded so the scoring endpoints work).
 
 ## Limitations
 - Nine months of data; no holiday peak or full winter season in the test period.
